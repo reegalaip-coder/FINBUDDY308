@@ -1,35 +1,41 @@
 """
-FinBuddy: watchlist analysis.
+FinBuddy: daily watchlist analysis.
 
-Reads your stocks from watchlist.txt, checks each one, and messages you on Telegram
-ONLY about the ones with something notable today (big move, unusual volume, new
-52-week high/low, moving-average cross, overbought/oversold, earnings coming up).
+Reads your stocks from watchlist.txt, checks each one, and messages everyone subscribed
+to the Telegram bot ONLY about the ones with something notable today (big move, unusual
+volume, new 52-week high/low, moving-average cross, overbought/oversold, earnings coming up).
 
 On-demand: run the workflow manually and type tickers in the "tickers" box to get
-a full analysis of those stocks right now, whether or not anything is unusual.
+a full analysis of those stocks right now (sent only to you, the owner).
 
 No buy/sell advice. This is information, not financial advice.
 """
 import os, json, time, datetime, warnings, requests, yfinance as yf
+from zoneinfo import ZoneInfo
 import marketdata as market
+import notify
 
-warnings.filterwarnings("ignore")
+warnings.filterwarnings("ignore", category=FutureWarning)
 
 # ---------- settings (edit these) ----------
 WATCHLIST_FILE = "watchlist.txt"
 DEFAULT_TICKERS = ["AAPL", "MSFT", "CBA.AX", "BHP.AX", "BTC-USD"]  # used if watchlist.txt is missing
-
-MOVE_PCT = 3.0         # flag if price moved at least this % since the previous close
-VOLUME_X = 2.0         # flag if volume is at least this many times the 20-day average
-NEAR_52W_PCT = 1.0     # flag if within this % of the 52-week high or low
+MOVE_PCT = 3.0          # flag if price moved at least this % since the previous close
+VOLUME_X = 2.0          # flag if volume is at least this many times the 20-day average
+NEAR_52W_PCT = 1.0      # flag if within this % of the 52-week high or low
 RSI_HIGH, RSI_LOW = 70, 30
-EARNINGS_DAYS = 3      # flag if earnings are within this many days
-MAX_NEWS = 3           # headlines shown per flagged stock
-NEWS_AGE_HOURS = 36    # only headlines newer than this
-SEND_WHEN_QUIET = True # send a short "nothing notable" message on quiet days
-
-GEMINI_MODEL = "gemini-3.8-flash"
+EARNINGS_DAYS = 3       # flag if earnings are within this many days
+MAX_NEWS = 3            # headlines shown per flagged stock
+NEWS_AGE_HOURS = 36     # only headlines newer than this
+SEND_WHEN_QUIET = True  # send a short "nothing notable" message on quiet days
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
 MODELS = [GEMINI_MODEL, "gemini-2.5-flash"]  # backup model if the first is overloaded
+TZ = ZoneInfo("Australia/Sydney")
+
+
+def local_today():
+    """Today's date in Sydney (the GitHub runner itself runs on UTC)."""
+    return datetime.datetime.now(TZ).date()
 
 
 # ---------- reading the watchlist ----------
@@ -76,7 +82,8 @@ def get_news(t):
     out = []
     try:
         items = yf.Ticker(market.base_symbol(t)).news or []
-    except Exception:
+    except Exception as e:
+        print(f"  news for {t} failed: {e}", flush=True)
         return out
     now = datetime.datetime.now(datetime.timezone.utc)
     for it in items:
@@ -94,13 +101,13 @@ def get_news(t):
             continue
         if (now - when).total_seconds() <= NEWS_AGE_HOURS * 3600:
             out.append(title)
-        if len(out) >= MAX_NEWS:
-            break
+            if len(out) >= MAX_NEWS:
+                break
     return out
 
 
 def earnings_soon(t):
-    if t in market.ALIASES:   # gold/silver have no earnings
+    if t in market.ALIASES:  # gold/silver have no earnings
         return None
     try:
         cal = yf.Ticker(t).calendar
@@ -108,11 +115,11 @@ def earnings_soon(t):
         for d in dates or []:
             if isinstance(d, datetime.datetime):
                 d = d.date()
-            days = (d - datetime.date.today()).days
+            days = (d - local_today()).days
             if 0 <= days <= EARNINGS_DAYS:
                 return d.isoformat(), days
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"  earnings lookup for {t} failed: {e}", flush=True)
     return None
 
 
@@ -142,7 +149,6 @@ def analyse(t, h):
     chg = (price / prev - 1) * 100
     r = {"ticker": t, "price": num(price), "change_pct": num(chg), "flags": []}
     f = r["flags"]
-
     if abs(chg) >= MOVE_PCT:
         f.append(f"{'Up' if chg > 0 else 'Down'} {abs(chg):.1f}% on the day")
 
@@ -157,19 +163,19 @@ def analyse(t, h):
                 if x >= VOLUME_X:
                     f.append(f"Volume {x:.1f}x the 20-day average")
 
-    # 52-week range
-    if len(close) >= 120:
+    # 52-week range (needs about a year of data to be a real 52-week range)
+    if len(close) >= 240:
         yr = close.iloc[-252:]
         hi, lo = float(yr.max()), float(yr.min())
         r["range_pos_pct"] = num((price - lo) / (hi - lo) * 100, 0) if hi > lo else None
         if price >= hi:
             f.append("New 52-week high")
         elif price >= hi * (1 - NEAR_52W_PCT / 100):
-            f.append("Within 1% of its 52-week high")
+            f.append(f"Within {NEAR_52W_PCT:g}% of its 52-week high")
         if price <= lo:
             f.append("New 52-week low")
         elif price <= lo * (1 + NEAR_52W_PCT / 100):
-            f.append("Within 1% of its 52-week low")
+            f.append(f"Within {NEAR_52W_PCT:g}% of its 52-week low")
 
     # moving averages
     if len(close) >= 202:
@@ -200,12 +206,16 @@ def analyse(t, h):
 
 # ---------- Gemini summary ----------
 def ask_gemini(prompt):
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        print("GEMINI_API_KEY is not set: skipping the AI summary.", flush=True)
+        return None
     for model in MODELS:
         for attempt in range(4):
             try:
                 g = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                    headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+                    headers={"x-goog-api-key": key},
                     json={"contents": [{"parts": [{"text": prompt}]}]},
                     timeout=60,
                 )
@@ -224,7 +234,7 @@ def ask_gemini(prompt):
                 time.sleep(5 * (attempt + 1))
                 continue
             print("Gemini reply:", g.text[:500])
-            break  # other error (bad key etc): try next model
+            break  # other error (bad key, unknown model...): try next model
     return None
 
 
@@ -246,7 +256,7 @@ def summarise(items):
 # ---------- message building ----------
 def fmt(r, manual):
     icon = "🟢" if (r["change_pct"] or 0) >= 0 else "🔴"
-    lines = [f"{icon} {market.display(r['ticker'])}  {market.money(r['price'], r['ticker'])} "
+    lines = [f"{icon} {market.display(r['ticker'])} {market.money(r['price'], r['ticker'])} "
              f"({(r['change_pct'] or 0):+.1f}%)"]
     for fl in r["flags"]:
         lines.append(f"  • {fl}")
@@ -267,30 +277,12 @@ def fmt(r, manual):
     return "\n".join(lines)
 
 
-def send_telegram(text):
-    chunks, cur = [], ""
-    for part in text.split("\n\n"):
-        if len(cur) + len(part) + 2 > 3800 and cur:
-            chunks.append(cur)
-            cur = part
-        else:
-            cur = f"{cur}\n\n{part}" if cur else part
-    chunks.append(cur)
-    for c in chunks:
-        resp = requests.post(
-            f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage",
-            data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": c},
-            timeout=30,
-        )
-        print("Telegram:", resp.status_code, resp.text, flush=True)
-        if resp.status_code == 404:
-            print("404 = Telegram does not recognise TELEGRAM_TOKEN. Re-copy it from @BotFather "
-                  "(no spaces, quotes or the word 'bot' in front).")
-        resp.raise_for_status()
-
-
 # ---------- main ----------
 def main():
+    notify.require_env("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID")
+    if not os.environ.get("GEMINI_API_KEY", "").strip():
+        print("Warning: GEMINI_API_KEY not set. Updates will go out without the AI summary.", flush=True)
+
     tickers, manual = read_watchlist()
     print(f"Checking {len(tickers)} stocks ({'on-demand' if manual else 'watchlist'}): "
           f"{', '.join(tickers)}", flush=True)
@@ -313,7 +305,7 @@ def main():
         if r["flags"]:
             r["news"] = get_news(r["ticker"])
 
-    today = datetime.date.today().isoformat()
+    today = local_today().isoformat()
     parts = []
     summary = None
     flagged = [r for r in shown if r["flags"]]
@@ -329,23 +321,34 @@ def main():
     elif SEND_WHEN_QUIET and results:
         mover = max(results, key=lambda r: abs(r["change_pct"] or 0))
         parts.append(f"✅ Watchlist quiet {today}: nothing notable across {len(results)} stocks.\n"
-                     f"Biggest mover: {mover['ticker']} ({(mover['change_pct'] or 0):+.1f}%)")
+                     f"Biggest mover: {market.display(mover['ticker'])} ({(mover['change_pct'] or 0):+.1f}%)")
+
     if summary and parts:
         parts.append(summary)
-    parts += [fmt(r, manual) for r in shown]
+    if parts:
+        parts += [fmt(r, manual) for r in shown]
+
+    failed_msg = None
     if failed:
-        parts.append("⚠️ Could not get data for: " + ", ".join(failed)
-                     + "\n(check spelling; ASX needs .AX, e.g. CBA.AX)")
+        failed_msg = ("⚠️ Could not get data for: " + ", ".join(failed)
+                      + "\n(check spelling; ASX needs .AX, e.g. CBA.AX)")
 
     if not manual:
         os.makedirs("data", exist_ok=True)
-        with open(f"data/{today}.json", "w") as f:
+        with open(f"data/{today}.json", "w", encoding="utf-8") as f:
             json.dump({"results": results, "failed": failed, "summary": summary}, f, indent=2)
 
     if parts:
-        send_telegram("\n\n".join(parts))
+        if manual and failed_msg:
+            parts.append(failed_msg)
+        # manual (on-demand) analyses go only to you; scheduled updates go to every subscriber
+        notify.broadcast("\n\n".join(parts), owner_only=manual)
     else:
-        print("Nothing notable and quiet messages are off: no message sent.")
+        print("Nothing notable and quiet messages are off: no message sent.", flush=True)
+        notify.sync()  # still pick up new /start and /stop messages
+
+    if failed_msg and not manual:
+        notify.broadcast(failed_msg, owner_only=True)  # data problems are only for you
 
 
 if __name__ == "__main__":

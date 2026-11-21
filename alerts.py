@@ -2,18 +2,22 @@
 FinBuddy hourly alerts.
 
 Runs every hour (see .github/workflows/hourly.yml). For every ticker in watchlist.txt
-it checks the move since the previous close. If a stock, crypto, index or currency is
-up or down ALERT_PCT (default 2%) or more, you get a Telegram message straight away.
+it checks the move since the previous close. If a stock, crypto, index, currency or
+gold/silver line is up or down ALERT_PCT (default 2%) or more, everyone subscribed to
+the Telegram bot gets a message straight away.
 
 No repeat spam: you are alerted once at 2%, again only if the move grows to 4%, 6%...
 or flips direction. The alert memory is kept in state/alerts.json.
 
+Every run also picks up new /start and /stop messages (see notify.py).
+
 Information only, not financial advice.
 """
-import os, json, time, datetime, warnings, requests, yfinance as yf
+import os, json, time, datetime, warnings, yfinance as yf
 import marketdata as market
+import notify
 
-warnings.filterwarnings("ignore")
+warnings.filterwarnings("ignore", category=FutureWarning)
 
 WATCHLIST_FILE = "watchlist.txt"
 STATE_FILE = "state/alerts.json"
@@ -45,6 +49,7 @@ def fetch(t):
     for attempt in range(2):
         try:
             print(f"Fetching {t}...", flush=True)
+            # market.history also handles the GOLD-INR / SILVER-AUD style lines
             h = market.history(t, "5d")
             close = h["Close"].dropna()
             if len(close) >= 2:
@@ -141,31 +146,20 @@ def build_message(alerts):
     alerts = sorted(alerts, key=lambda a: abs(a["chg"]), reverse=True)
     blocks = [f"🚨 Watchlist alert ({now})"]
     for a in alerts:
+        t = a["ticker"]
         icon = "🟢" if a["chg"] > 0 else "🔴"
         word = "up" if a["chg"] > 0 else "down"
-        lines = [f"{icon} {market.display(a['ticker'])} {word} {abs(a['chg']):.1f}% on the day",
-                 f"  Price {market.money(a['price'], a['ticker'])} "
-                 f"(previous close {market.money(a['prev'], a['ticker'])})"]
-        h = headline(a["ticker"])
+        lines = [f"{icon} {market.display(t)} {word} {abs(a['chg']):.1f}% on the day",
+                 f"  Price {market.money(a['price'], t)} (previous close {market.money(a['prev'], t)})"]
+        h = headline(t)
         if h:
             lines.append(f"  📰 {h}")
         blocks.append("\n".join(lines))
     return "\n\n".join(blocks)
 
 
-def send_telegram(text):
-    resp = requests.post(
-        f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage",
-        data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": text[:4000]},
-        timeout=30,
-    )
-    print("Telegram:", resp.status_code, resp.text, flush=True)
-    if resp.status_code == 404:
-        print("404 = Telegram does not recognise TELEGRAM_TOKEN. Re-copy it from @BotFather.")
-    resp.raise_for_status()
-
-
 def main():
+    notify.require_env("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID")
     tickers = read_watchlist()
     print(f"Checking {len(tickers)} tickers for moves of {ALERT_PCT}% or more: "
           f"{', '.join(tickers)}", flush=True)
@@ -174,10 +168,11 @@ def main():
     if failed:
         print("No data for:", ", ".join(failed), flush=True)   # not messaged hourly, to avoid noise
     if alerts:
-        send_telegram(build_message(alerts))
+        notify.broadcast(build_message(alerts))   # also picks up new /start and /stop first
         save_state(new_state)           # only after a successful send, so a failed send retries next hour
     else:
         print("No new moves to report.", flush=True)
+        notify.sync()                   # still pick up new /start and /stop messages
         if new_state != state:
             save_state(new_state)
 
