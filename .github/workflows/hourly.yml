@@ -7,8 +7,9 @@ on:
 permissions:
   contents: write
 
+# Same group as the daily job: both write state/subscribers.json, so they must never overlap.
 concurrency:
-  group: hourly-alerts
+  group: finbuddy
   cancel-in-progress: false
 
 jobs:
@@ -18,14 +19,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: "3.12"
+          cache: pip
       - run: pip install -r requirements.txt
       - run: python -u alerts.py
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           # ALERT_PCT: "2"   # uncomment and change to alert on bigger or smaller moves
-      - name: Save alert memory
+      - name: Save alert memory and subscribers
+        if: always()          # also save subscribers if the alert step failed part-way
         run: |
           git config user.name "bot"
           git config user.email "bot@users.noreply.github.com"
