@@ -1,0 +1,445 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 25028.98,
+      "change_pct": -5.61,
+      "flags": [
+        "Down 5.6% on the day",
+        "RSI 27 (oversold zone)"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 25.0,
+      "vs_200d": "below",
+      "rsi": 27.0,
+      "news": [
+        "Charlie Bilello Flags the Nasdaq 100\u2019s First Bear Market Since April 2025",
+        "DoorDash Just Dropped 11% in a Week. Is It Time to Sell, or Load Up?",
+        "3 Penny Stocks With Value Gaps Up To 81%"
+      ]
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 25126.5,
+      "change_pct": -5.54,
+      "flags": [
+        "Down 5.5% on the day",
+        "RSI 26 (oversold zone)"
+      ],
+      "volume_x": 1.7,
+      "range_pos_pct": 24.0,
+      "vs_200d": "below",
+      "rsi": 26.0,
+      "news": []
+    },
+    {
+      "ticker": "YM=F",
+      "price": 48216.0,
+      "change_pct": -1.96,
+      "flags": [
+        "RSI 27 (oversold zone)"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 31.0,
+      "vs_200d": "below",
+      "rsi": 27.0,
+      "news": []
+    },
+    {
+      "ticker": "ES=F",
+      "price": 6935.0,
+      "change_pct": -3.64,
+      "flags": [
+        "Down 3.6% on the day",
+        "RSI 24 (oversold zone)"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 24.0,
+      "news": []
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2587.4,
+      "change_pct": -2.85,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 1.6,
+      "range_pos_pct": 26.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": []
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8592.6,
+      "change_pct": -1.58,
+      "flags": [],
+      "range_pos_pct": 25.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 4995.6,
+      "change_pct": -1.34,
+      "flags": [],
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 33.84,
+      "change_pct": -1.23,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 64.0,
+      "vs_200d": "below",
+      "rsi": 35.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25800.6,
+      "change_pct": 1.12,
+      "flags": [
+        "RSI 79 (overbought zone)"
+      ],
+      "volume_x": 1.2,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 79.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 64635.2,
+      "change_pct": 2.49,
+      "flags": [
+        "New 52-week high",
+        "RSI 84 (overbought zone)"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 100.0,
+      "vs_200d": "above",
+      "rsi": 84.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 73207.25,
+      "change_pct": 0.44,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 89.0,
+      "vs_200d": "above",
+      "rsi": 63.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22750.8,
+      "change_pct": 0.61,
+      "flags": [],
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 63.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17785.5,
+      "change_pct": -0.1,
+      "flags": [],
+      "range_pos_pct": 83.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 83919.71,
+      "change_pct": 1.08,
+      "flags": [
+        "RSI 81 (overbought zone)"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 81.0,
+      "news": []
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 31322.65,
+      "change_pct": 1.3,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 40.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 143.94,
+      "change_pct": -1.59,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 42.0,
+      "vs_200d": "below",
+      "rsi": 33.0,
+      "news": []
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 57.21,
+      "change_pct": -4.01,
+      "flags": [
+        "Down 4.0% on the day",
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 1.1,
+      "range_pos_pct": 51.0,
+      "vs_200d": "below",
+      "rsi": 38.0,
+      "news": []
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 169.92,
+      "change_pct": -1.0,
+      "flags": [],
+      "volume_x": 1.5,
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 61.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 51.4,
+      "change_pct": -1.8,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 45.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": [
+        "Should you buy copper\u2019s dip? Here\u2019s why UBS favors long position"
+      ]
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 135.05,
+      "change_pct": 0.04,
+      "flags": [
+        "Volume 2.3x the 20-day average",
+        "RSI 28 (oversold zone)"
+      ],
+      "volume_x": 2.3,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 28.0,
+      "news": [
+        "Top 3 British Dividend Stocks To Watch In November 2026"
+      ]
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.44,
+      "change_pct": 2.13,
+      "flags": [],
+      "volume_x": 1.5,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.24,
+      "change_pct": -1.31,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 34.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 76.69,
+      "change_pct": -1.06,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 30.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 41.98,
+      "change_pct": -0.64,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 97.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 21.66,
+      "change_pct": -1.01,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 39.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 27.55,
+      "change_pct": -1.68,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 35.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 38.58,
+      "change_pct": -1.08,
+      "flags": [],
+      "volume_x": 1.7,
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 25.77,
+      "change_pct": -1.15,
+      "flags": [
+        "Volume 2.0x the 20-day average"
+      ],
+      "volume_x": 2.0,
+      "range_pos_pct": 74.0,
+      "vs_200d": "above",
+      "rsi": 43.0,
+      "news": []
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 60798.29,
+      "change_pct": 1.17,
+      "flags": [
+        "RSI 25 (oversold zone)"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 8.0,
+      "vs_200d": "below",
+      "rsi": 25.0,
+      "news": [
+        "Can Bitcoin Still Reach $1 Million by 2035?",
+        "The One Number Behind Every $5 XRP Forecast for 2030",
+        "Russia permits exchange crypto trading from November 22 as digital ruble expands in 2027"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1713.69,
+      "change_pct": 1.87,
+      "flags": [
+        "RSI 29 (oversold zone)"
+      ],
+      "volume_x": 0.6,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 29.0,
+      "news": [
+        "The One Number Behind Every $5 XRP Forecast for 2030",
+        "Only 5% of Cryptocurrencies Are Rising as Fed Rate Hike Fears Grow",
+        "ETH Is One Small Dip Away From Trouble, But Analyst Calls Ethereum\u2019s Strength Against Bitcoin \u2018Incredibly Positive\u2019"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 70.28,
+      "change_pct": 0.09,
+      "flags": [
+        "RSI 28 (oversold zone)"
+      ],
+      "volume_x": 0.6,
+      "range_pos_pct": 14.0,
+      "vs_200d": "below",
+      "rsi": 28.0,
+      "news": [
+        "Elon Musk\u2019s Grok AI Predicts Best and Worst Crypto in 2027: Who Are They?",
+        "Solana Just Launched New Privacy Features. Is It Worth Buying With $500 Right Now?",
+        "Elon Musk\u2019s Grok AI Predicts ETH Vs SOL For 2027: Who Wins?"
+      ]
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.92,
+      "change_pct": -0.87,
+      "flags": [
+        "RSI 29 (oversold zone)"
+      ],
+      "volume_x": 0.5,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 29.0,
+      "news": [
+        "Canada's largest bank doubles down on crypto stocks",
+        "The One Number Behind Every $5 XRP Forecast for 2030",
+        "How XRP Has Traded Every December Since 2017"
+      ]
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3515.4,
+      "change_pct": -4.62,
+      "flags": [
+        "Down 4.6% on the day",
+        "New 52-week low",
+        "RSI 22 (oversold zone)"
+      ],
+      "volume_x": 1.8,
+      "range_pos_pct": 0.0,
+      "vs_200d": "below",
+      "rsi": 22.0,
+      "news": [
+        "Top 3 Canadian Growth Stocks To Watch In November 2026",
+        "Gold Is Crashing Like 2008. Peter Schiff Says That's Exactly Why He's Bullish",
+        "7 Steps Gen Z Renters Can Build Into a Plan To Buy a First Home"
+      ]
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.07,
+      "change_pct": -7.33,
+      "flags": [
+        "Down 7.3% on the day",
+        "Volume 1307.0x the 20-day average",
+        "New 52-week low",
+        "RSI 22 (oversold zone)"
+      ],
+      "volume_x": 1307.0,
+      "range_pos_pct": 0.0,
+      "vs_200d": "below",
+      "rsi": 22.0,
+      "news": [
+        "The Great Cash Grab Is Crashing Gold, Silver And Bitcoin, Goldman Sachs Warns The Stock Selloff Isn't Over",
+        "Gold Price Is Moving With the Stock Market, and That\u2019s Bad",
+        "Goldman favours gold over silver as central bank demand supports prices"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
