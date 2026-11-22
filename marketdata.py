@@ -29,6 +29,37 @@ ALIASES = {
                    "label": "Silver", "cur": "AUD", "prefix": "A$", "unit": "per 10 g"},
 }
 
+# Plain-English names for messages. Anything not listed here just shows its ticker.
+# To add one, put a new line like   "TSLA": "Tesla",   in the list below.
+NAMES = {
+    # US and world indices
+    "^GSPC": "S&P 500", "^NDX": "Nasdaq 100", "^DJI": "Dow Jones (US30)", "^RUT": "Russell 2000",
+    "^AXJO": "ASX 200", "^ATLI": "ASX 20",
+    # US index futures (trade almost 24 hours, so they differ from the index)
+    "NQ=F": "Nasdaq 100 futures", "YM=F": "Dow Jones (US30) futures",
+    "ES=F": "S&P 500 futures", "RTY=F": "Russell 2000 futures",
+    # Indian indices
+    "^NSEI": "Nifty 50", "^BSESN": "Sensex", "^NSEBANK": "Nifty Bank", "^NSMIDCP": "Nifty Next 50",
+    "^CNXIT": "Nifty IT", "NIFTYMIDCAP150.NS": "Nifty Midcap 150",
+    "NIFTYSMLCAP250.NS": "Nifty Smallcap 250",
+    # ASX ETFs
+    "A200.AX": "ASX 200 ETF (A200)", "ILC.AX": "ASX 20 ETF (ILC)", "NDQ.AX": "Nasdaq 100 ETF (NDQ)",
+    # ASX shares
+    "CBA.AX": "Commonwealth Bank (CBA)", "BHP.AX": "BHP", "RIO.AX": "Rio Tinto (RIO)",
+    "FMG.AX": "Fortescue (FMG)", "NAB.AX": "National Australia Bank (NAB)",
+    "WES.AX": "Wesfarmers (WES)", "WOW.AX": "Woolworths (WOW)", "COL.AX": "Coles (COL)",
+    "GMG.AX": "Goodman Group (GMG)", "ANZ.AX": "ANZ", "GYG.AX": "Guzman y Gomez (GYG)",
+    "CSL.AX": "CSL", "WBC.AX": "Westpac (WBC)", "TLS.AX": "Telstra (TLS)",
+    # US shares
+    "AAPL": "Apple (AAPL)", "MSFT": "Microsoft (MSFT)", "TSLA": "Tesla (TSLA)", "NVDA": "Nvidia (NVDA)",
+    "AMZN": "Amazon (AMZN)", "GOOGL": "Alphabet/Google (GOOGL)", "META": "Meta (META)",
+    # Crypto
+    "BTC-USD": "Bitcoin", "ETH-USD": "Ethereum", "SOL-USD": "Solana", "XRP-USD": "XRP",
+    # Metals (US dollars per troy ounce) and currencies
+    "GC=F": "Gold (US$/oz)", "SI=F": "Silver (US$/oz)",
+    "AUDUSD=X": "AUD/USD", "USDINR=X": "USD/INR",
+}
+
 
 def base_symbol(t):
     """The real Yahoo symbol behind a ticker (used for news lookups)."""
@@ -37,7 +68,9 @@ def base_symbol(t):
 
 def display(t):
     a = ALIASES.get(t)
-    return f"{a['label']} in {a['cur']} {a['unit']}" if a else t
+    if a:
+        return f"{a['label']} in {a['cur']} {a['unit']}"
+    return NAMES.get(t, t)
 
 
 def _indian_group(whole):
