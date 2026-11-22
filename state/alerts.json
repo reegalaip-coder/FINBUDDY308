@@ -8,7 +8,7 @@
     "level": -2
   },
   "BTC-USD": {
-    "bar_date": "2026-11-21",
+    "bar_date": "2026-11-22",
     "level": 1
   },
   "ES=F": {
@@ -16,8 +16,8 @@
     "level": -1
   },
   "ETH-USD": {
-    "bar_date": "2026-11-21",
-    "level": 2
+    "bar_date": "2026-11-22",
+    "level": 1
   },
   "FMG.AX": {
     "bar_date": "2026-11-20",
@@ -56,11 +56,11 @@
     "level": -3
   },
   "SOL-USD": {
-    "bar_date": "2026-11-21",
+    "bar_date": "2026-11-22",
     "level": 1
   },
   "XRP-USD": {
-    "bar_date": "2026-11-21",
+    "bar_date": "2026-11-22",
     "level": 1
   },
   "YM=F": {
