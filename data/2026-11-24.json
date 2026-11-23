@@ -1,0 +1,404 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 26746.1,
+      "change_pct": 6.86,
+      "flags": [
+        "Up 6.9% on the day"
+      ],
+      "volume_x": 0.3,
+      "range_pos_pct": 46.0,
+      "vs_200d": "below",
+      "rsi": 42.0,
+      "news": [
+        "Nasdaq futures tripped a circuit breaker built for market crashes as Jensen Huang returned to Nvidia",
+        "Why stocks had their best Monday since 2020",
+        "Strategy Is Still Down 45% in a Month: Can MSTR Stock Revisit $150 as Bitcoin Holds $60,000?"
+      ]
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 26845.0,
+      "change_pct": 6.84,
+      "flags": [
+        "Up 6.8% on the day"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 42.0,
+      "news": []
+    },
+    {
+      "ticker": "YM=F",
+      "price": 49785.0,
+      "change_pct": 3.25,
+      "flags": [
+        "Up 3.3% on the day"
+      ],
+      "volume_x": 1.1,
+      "range_pos_pct": 48.0,
+      "vs_200d": "below",
+      "rsi": 40.0,
+      "news": []
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7270.5,
+      "change_pct": 4.84,
+      "flags": [
+        "Up 4.8% on the day"
+      ],
+      "volume_x": 1.1,
+      "range_pos_pct": 59.0,
+      "vs_200d": "below",
+      "rsi": 42.0,
+      "news": []
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2678.1,
+      "change_pct": 3.51,
+      "flags": [
+        "Up 3.5% on the day"
+      ],
+      "volume_x": 1.2,
+      "range_pos_pct": 40.0,
+      "vs_200d": "below",
+      "rsi": 41.0,
+      "news": []
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8570.6,
+      "change_pct": -0.26,
+      "flags": [],
+      "range_pos_pct": 23.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 4977.6,
+      "change_pct": -0.36,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": []
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 33.65,
+      "change_pct": -0.56,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 61.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25800.6,
+      "change_pct": 1.12,
+      "flags": [
+        "RSI 79 (overbought zone)"
+      ],
+      "volume_x": 1.2,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 79.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 64635.2,
+      "change_pct": 2.49,
+      "flags": [
+        "New 52-week high",
+        "RSI 84 (overbought zone)"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 100.0,
+      "vs_200d": "above",
+      "rsi": 84.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 73207.25,
+      "change_pct": 0.44,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 89.0,
+      "vs_200d": "above",
+      "rsi": 63.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22750.8,
+      "change_pct": 0.61,
+      "flags": [],
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 63.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17785.5,
+      "change_pct": -0.1,
+      "flags": [],
+      "range_pos_pct": 83.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 83919.71,
+      "change_pct": 1.08,
+      "flags": [
+        "RSI 81 (overbought zone)"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 81.0,
+      "news": []
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 31322.65,
+      "change_pct": 1.3,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 40.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 143.45,
+      "change_pct": -0.34,
+      "flags": [],
+      "volume_x": 1.3,
+      "range_pos_pct": 39.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 56.49,
+      "change_pct": -1.26,
+      "flags": [],
+      "volume_x": 1.8,
+      "range_pos_pct": 46.0,
+      "vs_200d": "below",
+      "rsi": 35.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 166.15,
+      "change_pct": -2.22,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 62.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 52.52,
+      "change_pct": 2.18,
+      "flags": [],
+      "volume_x": 1.4,
+      "range_pos_pct": 48.0,
+      "vs_200d": "below",
+      "rsi": 35.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 136.9,
+      "change_pct": 1.37,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 15.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.42,
+      "change_pct": -0.15,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.03,
+      "change_pct": -0.58,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 76.06,
+      "change_pct": -0.82,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 27.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 41.7,
+      "change_pct": -0.67,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 95.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 21.5,
+      "change_pct": -0.74,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 35.0,
+      "vs_200d": "below",
+      "rsi": 34.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 27.32,
+      "change_pct": -0.83,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 32.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 37.94,
+      "change_pct": -1.66,
+      "flags": [],
+      "volume_x": 1.3,
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.26,
+      "change_pct": 1.9,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 61250.51,
+      "change_pct": 0.14,
+      "flags": [
+        "RSI 27 (oversold zone)"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 10.0,
+      "vs_200d": "below",
+      "rsi": 27.0,
+      "news": [
+        "Kraken to honor trades from 71% bitcoin flash crash on Canadian dollar market",
+        "Bitcoin bottoms on 4-year anniversary of FTX low: Nvidia rips 30%",
+        "Strategy adds 457 bitcoin to balance sheet, buys back $212M of STRC"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1722.07,
+      "change_pct": 0.06,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 1.2,
+      "range_pos_pct": 13.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": [
+        "BTCS Sells $43.8 Million of Ether to Pay Down Aave Debts After Market Selloff",
+        "Tom Lee Says XRP\u2019s Supply Grows 5.4% a Year: Could It Cap XRP\u2019s Price by 2028?",
+        "Tom Lee Says Ethereum Is as Scarce as Bitcoin\u2014And Bitmine Just Bought More"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 72.35,
+      "change_pct": 2.52,
+      "flags": [],
+      "volume_x": 1.4,
+      "range_pos_pct": 17.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.94,
+      "change_pct": 1.67,
+      "flags": [],
+      "volume_x": 1.4,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3634.4,
+      "change_pct": 3.39,
+      "flags": [
+        "Up 3.4% on the day"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 32.0,
+      "news": [
+        "China Gold International Resources And 2 Other Canadian Defensive Stocks",
+        "Derive Lists Options on Anthropic, Oil, and the S&P 500",
+        "Canadian bond yields mostly lower with focus on stock market"
+      ]
+    },
+    {
+      "ticker": "SI=F",
+      "price": 42.99,
+      "change_pct": 4.76,
+      "flags": [
+        "Up 4.8% on the day",
+        "Volume 1116.2x the 20-day average",
+        "RSI 29 (oversold zone)"
+      ],
+      "volume_x": 1116.2,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 29.0,
+      "news": [
+        "BC-Gold-Silver",
+        "Nvidia\u2019s Rally Ripples Across Markets",
+        "Is It Time To Buy Silver? This Put Strategy In Options Trading Counts On A Limited Decline"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
