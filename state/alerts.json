@@ -1,11 +1,11 @@
 {
   "ANZ.AX": {
-    "bar_date": "2026-11-18",
+    "bar_date": "2026-11-23",
     "level": -1
   },
   "BHP.AX": {
-    "bar_date": "2026-11-19",
-    "level": -2
+    "bar_date": "2026-11-23",
+    "level": 1
   },
   "BTC-USD": {
     "bar_date": "2026-11-22",
@@ -20,7 +20,7 @@
     "level": 1
   },
   "ETH-USD": {
-    "bar_date": "2026-11-22",
+    "bar_date": "2026-11-23",
     "level": 1
   },
   "FMG.AX": {
@@ -80,7 +80,7 @@
     "level": -1
   },
   "^CNXIT": {
-    "bar_date": "2026-11-20",
+    "bar_date": "2026-11-23",
     "level": 1
   },
   "^NDX": {
