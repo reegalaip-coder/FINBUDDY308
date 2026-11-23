@@ -16,8 +16,8 @@
     "level": -1
   },
   "ES=F": {
-    "bar_date": "2026-11-20",
-    "level": -1
+    "bar_date": "2026-11-22",
+    "level": 1
   },
   "ETH-USD": {
     "bar_date": "2026-11-22",
@@ -28,8 +28,8 @@
     "level": 1
   },
   "GC=F": {
-    "bar_date": "2026-11-20",
-    "level": -2
+    "bar_date": "2026-11-22",
+    "level": 1
   },
   "GYG.AX": {
     "bar_date": "2026-11-20",
