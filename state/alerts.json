@@ -32,7 +32,7 @@
     "level": 2
   },
   "GYG.AX": {
-    "bar_date": "2026-11-23",
+    "bar_date": "2026-11-24",
     "level": 1
   },
   "ILC.AX": {
@@ -44,8 +44,8 @@
     "level": -1
   },
   "NDQ.AX": {
-    "bar_date": "2026-11-20",
-    "level": -2
+    "bar_date": "2026-11-24",
+    "level": 1
   },
   "NQ=F": {
     "bar_date": "2026-11-23",
