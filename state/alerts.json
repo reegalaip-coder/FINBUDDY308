@@ -52,8 +52,8 @@
     "level": 2
   },
   "NQ=F": {
-    "bar_date": "2026-11-23",
-    "level": 3
+    "bar_date": "2026-11-24",
+    "level": -1
   },
   "RTY=F": {
     "bar_date": "2026-11-23",
@@ -73,7 +73,7 @@
   },
   "XRP-USD": {
     "bar_date": "2026-11-24",
-    "level": 1
+    "level": -1
   },
   "YM=F": {
     "bar_date": "2026-11-23",
