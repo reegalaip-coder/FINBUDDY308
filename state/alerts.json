@@ -4,8 +4,8 @@
     "level": 1
   },
   "BHP.AX": {
-    "bar_date": "2026-11-24",
-    "level": 1
+    "bar_date": "2026-11-25",
+    "level": -1
   },
   "BTC-USD": {
     "bar_date": "2026-11-24",
@@ -24,8 +24,8 @@
     "level": -1
   },
   "FMG.AX": {
-    "bar_date": "2026-11-20",
-    "level": 1
+    "bar_date": "2026-11-25",
+    "level": -1
   },
   "GC=F": {
     "bar_date": "2026-11-24",
@@ -48,11 +48,15 @@
     "level": 1
   },
   "NDQ.AX": {
-    "bar_date": "2026-11-24",
-    "level": 2
+    "bar_date": "2026-11-25",
+    "level": -1
   },
   "NQ=F": {
     "bar_date": "2026-11-24",
+    "level": -1
+  },
+  "RIO.AX": {
+    "bar_date": "2026-11-25",
     "level": -1
   },
   "RTY=F": {
