@@ -8,8 +8,8 @@
     "level": 1
   },
   "BTC-USD": {
-    "bar_date": "2026-11-23",
-    "level": 1
+    "bar_date": "2026-11-24",
+    "level": -1
   },
   "CBA.AX": {
     "bar_date": "2026-11-23",
@@ -65,7 +65,7 @@
   },
   "SOL-USD": {
     "bar_date": "2026-11-24",
-    "level": 1
+    "level": -1
   },
   "WES.AX": {
     "bar_date": "2026-11-24",
