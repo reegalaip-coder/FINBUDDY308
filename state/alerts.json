@@ -20,16 +20,16 @@
     "level": 2
   },
   "ETH-USD": {
-    "bar_date": "2026-11-23",
-    "level": 1
+    "bar_date": "2026-11-24",
+    "level": -1
   },
   "FMG.AX": {
     "bar_date": "2026-11-20",
     "level": 1
   },
   "GC=F": {
-    "bar_date": "2026-11-23",
-    "level": 2
+    "bar_date": "2026-11-24",
+    "level": -1
   },
   "GMG.AX": {
     "bar_date": "2026-11-24",
@@ -61,7 +61,7 @@
   },
   "SI=F": {
     "bar_date": "2026-11-24",
-    "level": -1
+    "level": -2
   },
   "SOL-USD": {
     "bar_date": "2026-11-24",
@@ -92,8 +92,8 @@
     "level": 1
   },
   "^NDX": {
-    "bar_date": "2026-11-23",
-    "level": 3
+    "bar_date": "2026-11-24",
+    "level": -1
   },
   "^NSEBANK": {
     "bar_date": "2026-11-23",
