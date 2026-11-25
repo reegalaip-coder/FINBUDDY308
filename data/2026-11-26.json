@@ -1,0 +1,379 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 26046.9,
+      "change_pct": -0.64,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 25997.25,
+      "change_pct": -1.06,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 34.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50226.0,
+      "change_pct": 0.33,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 53.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7187.5,
+      "change_pct": -0.42,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 54.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2705.7,
+      "change_pct": 0.61,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 43.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8692.4,
+      "change_pct": -0.39,
+      "flags": [],
+      "range_pos_pct": 36.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5048.4,
+      "change_pct": -0.31,
+      "flags": [],
+      "range_pos_pct": 54.0,
+      "vs_200d": "below",
+      "rsi": 40.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.1,
+      "change_pct": -0.18,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 69.0,
+      "vs_200d": "above",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25349.65,
+      "change_pct": -1.75,
+      "flags": [],
+      "volume_x": 1.4,
+      "range_pos_pct": 76.0,
+      "vs_200d": "above",
+      "rsi": 67.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 62585.35,
+      "change_pct": -3.17,
+      "flags": [
+        "Down 3.2% on the day",
+        "50-day average crossed above the 200-day (golden cross)"
+      ],
+      "volume_x": 1.1,
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 68.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 72245.4,
+      "change_pct": -1.31,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 83.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22542.45,
+      "change_pct": -0.92,
+      "flags": [],
+      "range_pos_pct": 76.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17662.6,
+      "change_pct": -0.69,
+      "flags": [],
+      "range_pos_pct": 80.0,
+      "vs_200d": "above",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 82435.99,
+      "change_pct": -1.77,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 69.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 31850.8,
+      "change_pct": 1.69,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 44.0,
+      "vs_200d": "above",
+      "rsi": 54.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 145.51,
+      "change_pct": -0.38,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 1.3,
+      "range_pos_pct": 52.0,
+      "vs_200d": "below",
+      "rsi": 42.0,
+      "news": []
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 57.12,
+      "change_pct": -2.77,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 1.7,
+      "range_pos_pct": 50.0,
+      "vs_200d": "below",
+      "rsi": 41.0,
+      "news": []
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 169.66,
+      "change_pct": 0.28,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 71.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 52.22,
+      "change_pct": -1.9,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 135.03,
+      "change_pct": -2.04,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.33,
+      "change_pct": -2.56,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 34.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.38,
+      "change_pct": -0.71,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 78.06,
+      "change_pct": -0.09,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 42.69,
+      "change_pct": 0.83,
+      "flags": [
+        "New 52-week high"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 100.0,
+      "vs_200d": "above",
+      "rsi": 63.0,
+      "news": [
+        "3 Australian Consumer Staples Stocks For Rising Cost Of Living Pressure"
+      ]
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 21.72,
+      "change_pct": -0.37,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 40.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.14,
+      "change_pct": 0.43,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 42.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 38.57,
+      "change_pct": -0.26,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.57,
+      "change_pct": -0.45,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 60033.09,
+      "change_pct": 0.48,
+      "flags": [
+        "RSI 26 (oversold zone)"
+      ],
+      "volume_x": 1.2,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 26.0,
+      "news": [
+        "Kraken's new credit cards offer up to 4% bitcoin rewards",
+        "Bitcoin hovers near $59,000, on pace for its worst month since June 2022",
+        "Japan's biggest banks pick Solana as Fidelity adds DeFi tokens"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1681.7,
+      "change_pct": 0.24,
+      "flags": [
+        "RSI 29 (oversold zone)"
+      ],
+      "volume_x": 1.0,
+      "range_pos_pct": 10.0,
+      "vs_200d": "below",
+      "rsi": 29.0,
+      "news": [
+        "Analyst explains why Bitcoin\u2019s next move depends on Nasdaq",
+        "Fidelity Files for a Spot Chainlink ETF",
+        "Franklin Templeton Adds Hyperliquid's HYPE to Its Crypto Index ETF"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 70.45,
+      "change_pct": 1.17,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 14.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.94,
+      "change_pct": 1.36,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3617.8,
+      "change_pct": 1.57,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 34.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.67,
+      "change_pct": 2.23,
+      "flags": [
+        "Volume 1098.6x the 20-day average",
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 1098.6,
+      "range_pos_pct": 1.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": [
+        "BC-Gold-Silver",
+        "Gold Futures Settle Off Day\u2019s Lows as Yields, U.S. Dollar Slip",
+        "Fund Trims and Adds Seabridge Gold (SA) on Volatility"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
