@@ -16,8 +16,8 @@
     "level": -1
   },
   "ES=F": {
-    "bar_date": "2026-11-23",
-    "level": 2
+    "bar_date": "2026-11-25",
+    "level": -1
   },
   "ETH-USD": {
     "bar_date": "2026-11-25",
@@ -96,7 +96,7 @@
     "level": 1
   },
   "^NDX": {
-    "bar_date": "2026-11-24",
+    "bar_date": "2026-11-25",
     "level": -1
   },
   "^NSEBANK": {
