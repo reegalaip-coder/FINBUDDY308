@@ -87,6 +87,10 @@
     "bar_date": "2026-11-20",
     "level": -1
   },
+  "^BSESN": {
+    "bar_date": "2026-11-25",
+    "level": 1
+  },
   "^CNXIT": {
     "bar_date": "2026-11-23",
     "level": 1
@@ -96,7 +100,11 @@
     "level": -1
   },
   "^NSEBANK": {
-    "bar_date": "2026-11-23",
-    "level": -1
+    "bar_date": "2026-11-25",
+    "level": 1
+  },
+  "^NSEI": {
+    "bar_date": "2026-11-25",
+    "level": 1
   }
 }
