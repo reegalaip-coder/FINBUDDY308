@@ -28,8 +28,8 @@
     "level": 1
   },
   "GC=F": {
-    "bar_date": "2026-11-24",
-    "level": -1
+    "bar_date": "2026-11-26",
+    "level": 1
   },
   "GMG.AX": {
     "bar_date": "2026-11-24",
@@ -60,12 +60,12 @@
     "level": 1
   },
   "SI=F": {
-    "bar_date": "2026-11-25",
-    "level": 1
+    "bar_date": "2026-11-26",
+    "level": 2
   },
   "SOL-USD": {
-    "bar_date": "2026-11-25",
-    "level": -2
+    "bar_date": "2026-11-26",
+    "level": 1
   },
   "WES.AX": {
     "bar_date": "2026-11-24",
@@ -92,7 +92,7 @@
     "level": 1
   },
   "^CNXIT": {
-    "bar_date": "2026-11-23",
+    "bar_date": "2026-11-26",
     "level": 1
   },
   "^NDX": {
