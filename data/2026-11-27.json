@@ -1,0 +1,393 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 26046.9,
+      "change_pct": -0.64,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 26221.25,
+      "change_pct": 0.46,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50443.0,
+      "change_pct": 0.43,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 55.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7234.5,
+      "change_pct": 0.54,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 57.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2720.8,
+      "change_pct": 0.54,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 45.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8763.8,
+      "change_pct": 0.82,
+      "flags": [],
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5092.1,
+      "change_pct": 0.87,
+      "flags": [],
+      "range_pos_pct": 60.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.42,
+      "change_pct": 0.94,
+      "flags": [],
+      "volume_x": 1.3,
+      "range_pos_pct": 74.0,
+      "vs_200d": "above",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25819.25,
+      "change_pct": 1.85,
+      "flags": [
+        "RSI 72 (overbought zone)"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 72.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 63703.25,
+      "change_pct": 1.79,
+      "flags": [
+        "RSI 71 (overbought zone)"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 94.0,
+      "vs_200d": "above",
+      "rsi": 71.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 72788.05,
+      "change_pct": 0.75,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 59.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22591.4,
+      "change_pct": 0.22,
+      "flags": [],
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 59.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17630.6,
+      "change_pct": -0.18,
+      "flags": [],
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 83938.28,
+      "change_pct": 1.82,
+      "flags": [
+        "RSI 73 (overbought zone)"
+      ],
+      "volume_x": 1.5,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 73.0,
+      "news": []
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 32207.55,
+      "change_pct": 1.12,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 47.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 146.79,
+      "change_pct": 0.88,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.6,
+      "range_pos_pct": 60.0,
+      "vs_200d": "above",
+      "rsi": 46.0,
+      "news": []
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 57.63,
+      "change_pct": 0.89,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 53.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 169.99,
+      "change_pct": 0.19,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 59.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 53.99,
+      "change_pct": 3.39,
+      "flags": [
+        "Up 3.4% on the day"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 53.0,
+      "vs_200d": "below",
+      "rsi": 43.0,
+      "news": [
+        "Montero Mining receives BHP historical drilling database for Avispa",
+        "Montero Mining receives BHP historical drilling database for Avispa",
+        "Copper Miners ETF Is on a 13-Week Losing Streak. When to Buy."
+      ]
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 139.79,
+      "change_pct": 3.53,
+      "flags": [
+        "Up 3.5% on the day"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 19.0,
+      "vs_200d": "below",
+      "rsi": 40.0,
+      "news": [
+        "UK miners rise as copper rebounds from 11-month low",
+        "AI fears trigger plunge in copper prices",
+        "AI fears trigger plunge in copper prices"
+      ]
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.85,
+      "change_pct": 3.9,
+      "flags": [
+        "Up 3.9% on the day"
+      ],
+      "volume_x": 0.6,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 43.0,
+      "news": []
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.24,
+      "change_pct": -0.38,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 77.64,
+      "change_pct": -0.54,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 35.0,
+      "vs_200d": "below",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 41.81,
+      "change_pct": -2.06,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 94.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 21.71,
+      "change_pct": -0.05,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 40.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.03,
+      "change_pct": -0.39,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 41.0,
+      "vs_200d": "below",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 38.81,
+      "change_pct": 0.62,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 84.0,
+      "vs_200d": "above",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.56,
+      "change_pct": -0.04,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 60514.57,
+      "change_pct": 0.23,
+      "flags": [
+        "RSI 28 (oversold zone)"
+      ],
+      "volume_x": 0.7,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 28.0,
+      "news": [
+        "10 big money topics you might have to tackle over turkey: A Yahoo Finance guide to Nvidia, markets, and more",
+        "A 30% Bitcoin crash hasn't shaken this asset manager's $1.6 million call",
+        "Bitcoin, XRP, Ethereum face brutal crash risk as key levels crack"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1695.6,
+      "change_pct": 0.29,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 0.6,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": [
+        "Bitcoin, XRP, Ethereum face brutal crash risk as key levels crack",
+        "Bitcoin Tops $60,000 as Risk Assets Rise in Holiday Trading",
+        "Why Ethereum Is Racing Toward Hash-Based Signatures: Uneasy Money"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 71.16,
+      "change_pct": 1.09,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 15.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.95,
+      "change_pct": 1.3,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 35.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3593.4,
+      "change_pct": 1.63,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 34.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.75,
+      "change_pct": 4.24,
+      "flags": [
+        "Up 4.2% on the day",
+        "Volume 432.1x the 20-day average"
+      ],
+      "volume_x": 432.1,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 32.0,
+      "news": [
+        "Axies Ventures targets copper and gold opportunities",
+        "Gold Rises But Big Moves Seen as Unlikely for Now",
+        "Oreterra Metals sees potential for new porphyry system at Trek South"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
