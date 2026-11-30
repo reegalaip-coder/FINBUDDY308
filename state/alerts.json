@@ -8,7 +8,7 @@
     "level": 1
   },
   "BTC-USD": {
-    "bar_date": "2026-11-27",
+    "bar_date": "2026-11-30",
     "level": -1
   },
   "CBA.AX": {
@@ -84,11 +84,11 @@
     "level": 1
   },
   "^BSESN": {
-    "bar_date": "2026-11-25",
+    "bar_date": "2026-11-30",
     "level": 1
   },
   "^CNXIT": {
-    "bar_date": "2026-11-26",
+    "bar_date": "2026-11-30",
     "level": 1
   },
   "^NDX": {
@@ -96,11 +96,11 @@
     "level": 1
   },
   "^NSEBANK": {
-    "bar_date": "2026-11-23",
-    "level": -1
+    "bar_date": "2026-11-30",
+    "level": 1
   },
   "^NSEI": {
-    "bar_date": "2026-11-25",
+    "bar_date": "2026-11-30",
     "level": 1
   }
 }
