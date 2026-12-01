@@ -1,0 +1,73 @@
+name: ASX 20 swing scan
+on:
+  schedule:
+    # 07:00 UTC = 6:00 PM Sydney in summer (5:00 PM in winter), Mon-Fri. The ASX closes at 4:00 PM
+    # local time, so the day's bar is complete and you can place orders before the next open.
+    - cron: "0 7 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scan = today's swing ideas, backtest = replay the rules over ~5 years"
+        type: choice
+        options: [scan, backtest]
+        default: scan
+      tickers:
+        description: "Optional: scan only these (e.g. CBA.AX BHP.AX). Empty = asx20.txt"
+        required: false
+        default: ""
+      force:
+        description: "Re-scan even if today's bar was already scanned and re-send existing ideas"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Same group as the other jobs: they all write files under state/ and must never overlap.
+concurrency:
+  group: finbuddy
+  cancel-in-progress: false
+
+jobs:
+  swing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run
+        run: |
+          if [ "${{ github.event.inputs.mode }}" = "backtest" ]; then
+            python -u swing_agent.py --backtest
+          else
+            python -u swing_agent.py
+          fi
+        env:
+          # Sent ONLY to TELEGRAM_CHAT_ID (you). Subscribers never receive swing ideas.
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional: adds a one-line risk note per idea
+          TICKERS: ${{ github.event.inputs.tickers }}
+          FORCE: ${{ github.event.inputs.force }}
+          MIN_SCORE: "60"          # raise (e.g. 70) for fewer, higher-quality ideas
+          MAX_IDEAS: "5"
+          ACCOUNT_SIZE: ""         # e.g. "20000" (A$) to get a share count per idea; empty = no sizing
+          RISK_PCT: "1"            # % of the account risked on each trade
+      - name: Save state and data
+        if: always()
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          mkdir -p data state
+          git add data state
+          if git diff --cached --quiet; then
+            echo "nothing to save"
+          else
+            git commit -m "Swing scan"
+            git pull --rebase
+            git push
+          fi
