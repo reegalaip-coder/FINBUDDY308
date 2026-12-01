@@ -4,6 +4,7 @@ any long swing setups, each with entry, stop-loss and two targets.
 
   python swing_agent.py              daily scan (what the GitHub Action runs, Mon-Fri evening Sydney)
   python swing_agent.py --backtest   replays the same rules over ~5 years and reports win rate / R
+  python swing_agent.py --experiment tests rule variants, with costs, on unseen data (see run_experiment)
 
 How an idea is built
   1. Technical engine (swing_engine.py): trend pullback, volume breakout, oversold reversal.
@@ -478,6 +479,74 @@ def run_backtest():
     return 0
 
 
+# ---------------------------------------------------------------- experiment (variants, honest split)
+COST_PCT = 0.5   # round trip: ~A$20 brokerage on a ~A$5,000 trade (0.4%) + slippage (0.1%)
+VARIANTS = {
+    "A  baseline (as live)":                    dict(),
+    "B  only when ASX200 healthy":              dict(min_regime=2),
+    "C  B + stock beats index":                 dict(min_regime=2, need_rs=True),
+    "D  C, no reversal setup":                  dict(min_regime=2, need_rs=True, kinds={"pullback", "breakout"}),
+    "E  C + trailing stop (3 ATR) after T1":    dict(min_regime=2, need_rs=True, trail=3.0, max_hold=30),
+    "F  C with 2R/4R targets, 25 day hold":     dict(min_regime=2, need_rs=True, t1_r=2.0, t2_r=4.0, max_hold=25),
+    "G  C, tight 1R/2R targets":                dict(min_regime=2, need_rs=True, t1_r=1.0, t2_r=2.0),
+    "H  pullback only, healthy + beats index":  dict(min_regime=2, need_rs=True, kinds={"pullback"}),
+    "I  breakout only, healthy + beats index":  dict(min_regime=2, need_rs=True, kinds={"breakout"}),
+}
+PASS_IS, PASS_OOS, PASS_OOS_N = 0.10, 0.05, 20     # avg R needed in-sample / out-of-sample, min OOS trades
+
+
+def run_experiment():
+    notify.require_env("TELEGRAM_TOKEN", "TELEGRAM_CHAT_ID")
+    tickers = read_universe()
+    bench = fetch_bench("6y")
+    frames = {t: h for t in tickers if (h := fetch(t, "6y")) is not None}
+    if not frames or bench is None:
+        notify.broadcast("Experiment could not download data.", owner_only=True)
+        return 1
+    dates = se.clean_frame(next(iter(frames.values()))).index[se.MIN_BARS:]
+    cut = str(dates[int(len(dates) * 0.6)].date())
+    print(f"In-sample: before {cut}. Out-of-sample: {cut} onward (never used to choose anything).", flush=True)
+
+    def cell(ts):
+        s = se._stats(ts)
+        if not s:
+            return "   - "
+        pf = "n/a" if s["profit_factor"] is None else f"{s['profit_factor']:.2f}"
+        return f"n{s['n']:>3} {s['avg_r']:+.2f}R PF{pf}"
+
+    lines = [f"🧬 Swing experiment: {len(frames)} stocks, ~5 yrs. Costs of {COST_PCT}% per round trip INCLUDED.",
+             f"Variants were tuned on data before {cut} and judged on data after it.",
+             "Pass = in-sample > +%.2fR AND out-of-sample > +%.2fR with at least %d trades, both profit factors > 1.15."
+             % (PASS_IS, PASS_OOS, PASS_OOS_N), ""]
+    winners, out = [], {}
+    for name, kw in VARIANTS.items():
+        trades = se.backtest(frames, bench, min_tech=60, cost_pct=COST_PCT, **kw)
+        a = [t for t in trades if t["date"] < cut]
+        b = [t for t in trades if t["date"] >= cut]
+        sa_, sb = se._stats(a), se._stats(b)
+        ok = bool(sa_ and sb and sa_["avg_r"] > PASS_IS and sb["avg_r"] > PASS_OOS and sb["n"] >= PASS_OOS_N
+                  and (sa_["profit_factor"] or 0) > 1.15 and (sb["profit_factor"] or 0) > 1.15)
+        if ok:
+            winners.append(name)
+        out[name] = {"in_sample": sa_, "out_of_sample": sb, "pass": ok}
+        lines.append(f"{'✅' if ok else '❌'} {name}\n     IN  {cell(a)}\n     OUT {cell(b)}")
+    lines.append("")
+    if winners:
+        lines.append(f"{len(winners)} of {len(VARIANTS)} variants passed: " + "; ".join(w.split('  ')[0] for w in winners) +
+                     ". Even so, {0} variants were tried, so one passing can be luck. Paper trade it for a few months "
+                     "before risking money.".format(len(VARIANTS)))
+    else:
+        lines.append("No variant passed. On this evidence the approach has no reliable edge on the ASX 20 after costs. "
+                     "Do not trade it; try a different universe or idea instead of loosening the pass rule.")
+    lines.append("R = planned risk per trade. Survivorship bias (today's ASX 20) and no fundamentals test still apply.")
+    print("\n".join(lines), flush=True)
+    os.makedirs(OUT_DIR, exist_ok=True)
+    save_json(f"{OUT_DIR}/experiment.json", {"cut": cut, "variants": out})
+    notify.broadcast("\n".join(lines), owner_only=True)
+    return 0
+
+
 if __name__ == "__main__":
-    code = run_backtest() if "--backtest" in sys.argv else main()
+    code = (run_backtest() if "--backtest" in sys.argv else
+            run_experiment() if "--experiment" in sys.argv else main())
     sys.exit(code or 0)

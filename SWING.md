@@ -13,7 +13,7 @@ jobs are untouched.
 | `swing_agent.py` | The agent: downloads data, fundamentals, event risk, tracks ideas, optional Gemini note, sends to you. `--backtest` replays the rules. |
 | `asx20.txt` | The universe. **Check it against the current index** (S&P reviews it each quarter) and edit on GitHub. |
 | `.github/workflows/swing.yml` | The schedule (Mon-Fri 07:00 UTC) and a manual run with `scan` / `backtest`. |
-| `tests/test_swing_engine.py` | 10 tests: no look-ahead, trade rules, gaps, stops, fundamentals. Run `python tests/test_swing_engine.py`. |
+| `tests/test_swing_engine.py` | 12 tests: no look-ahead, trade rules, gaps, stops, fundamentals. Run `python tests/test_swing_engine.py`. |
 
 No new secrets or packages. It uses the same `TELEGRAM_TOKEN`, `TELEGRAM_CHAT_ID`, optional `GEMINI_API_KEY`.
 
@@ -62,3 +62,11 @@ Sent ideas are remembered in `state/swing_signals.json`. Each evening you also g
 * Yahoo data is free and sometimes late or wrong; fundamentals fields are the flakiest. Missing data degrades the score instead of crashing the run.
 * Daily bars cannot show the order of events inside a day. The simulator assumes the stop is hit first when both are possible.
 * Information only, not financial advice. You make and own every trade.
+
+## Experiment mode (testing rule changes honestly)
+
+Actions → ASX 20 swing scan → Run workflow → mode `experiment`. It tests 9 rule variants (only trade
+when the ASX 200 is healthy, only stocks beating the index, no reversals, trailing stop, other targets)
+with **brokerage and slippage included**, tuned on the first 60% of the history and judged on the
+last 40% that no rule was chosen from. A variant passes only if it is profitable in both halves.
+If none pass, don't trade the system, and don't loosen the pass rule.

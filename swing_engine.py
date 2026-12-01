@@ -267,10 +267,12 @@ def kind_story(A, i, p):
     return f"Oversold (RSI {A['rsi'][i - 2:i + 1].min():.0f} low) at the lower Bollinger band in an uptrend; bullish bar"
 
 
-def analyse_at(A, i, regime_adjust=True):
-    """Best idea on bar i or None. Includes the market-regime penalty."""
+def analyse_at(A, i, regime_adjust=True, kinds=None):
+    """Best idea on bar i or None. Includes the market-regime penalty. kinds: optional allowed setups."""
     best = None
     for p in detect(A, i):
+        if kinds is not None and p["kind"] not in kinds:
+            continue
         sc, why = score_tech(A, i, p)
         reg = A["regime"][i]
         if regime_adjust:
@@ -284,7 +286,7 @@ def analyse_at(A, i, regime_adjust=True):
 
 
 # ---------------------------------------------------------------- trade simulation (live tracker + backtest)
-def simulate(A, i, p, max_wait=MAX_WAIT, max_hold=MAX_HOLD):
+def simulate(A, i, p, max_wait=MAX_WAIT, max_hold=MAX_HOLD, trail=None):
     """
     Walk forward from signal bar i. Conservative rules (a daily bar hides the order of events):
       * entry fills at max(open, trigger); cancelled if it opens above the chase limit, or trades
@@ -326,8 +328,10 @@ def simulate(A, i, p, max_wait=MAX_WAIT, max_hold=MAX_HOLD):
         if stage == 0 and h >= t1:
             realised, stage, cur_stop = 0.5 * (t1 - fill) / ra, 1, fill
             continue                                                   # T2 is checked from the next bar
-        if stage == 1 and h >= t2:
+        if stage == 1 and trail is None and h >= t2:
             return _closed(realised + 0.5 * (t2 - fill) / ra, k, "target2", fill)
+        if stage == 1 and trail is not None:             # trailing stop on the second half (no fixed T2)
+            cur_stop = max(cur_stop, h - trail * p["atr"])
         if k == last_k and k - fj >= max_hold:
             return _closed(realised + (1 - 0.5 * stage) * (c - fill) / ra, k, "time_exit", fill)
     k = last_k
@@ -343,8 +347,15 @@ def _closed(r, k, how, fill):
 
 
 # ---------------------------------------------------------------- back-test
-def backtest(frames, bench=None, min_tech=55, start=MIN_BARS):
-    """frames: {ticker: OHLCV DataFrame}. Replays the live signal + trade rules over history."""
+def backtest(frames, bench=None, min_tech=55, start=MIN_BARS, kinds=None, min_regime=0, need_rs=False,
+             t1_r=T1_R, t2_r=T2_R, trail=None, max_hold=MAX_HOLD, cost_pct=0.0):
+    """
+    frames: {ticker: OHLCV DataFrame}. Replays the live signal + trade rules over history.
+    Optional variants: kinds (allowed setups), min_regime (2 = only when the ASX 200 is healthy),
+    need_rs (stock must beat the index over 1 and 3 months), t1_r/t2_r (target multiples),
+    trail (ATR multiple for a trailing stop on the second half instead of T2), max_hold,
+    cost_pct (round-trip brokerage + slippage as % of the entry price, charged in R).
+    """
     trades = []
     for t, df in frames.items():
         try:
@@ -353,12 +364,18 @@ def backtest(frames, bench=None, min_tech=55, start=MIN_BARS):
             continue
         n, i = len(A["close"]), start
         while i < n - 1:
-            sig = analyse_at(A, i)
-            if sig and sig["score_tech"] >= min_tech:
-                res = simulate(A, i, sig)
+            sig = analyse_at(A, i, kinds=kinds)
+            ok = sig and sig["score_tech"] >= min_tech and A["regime"][i] >= min_regime
+            if ok and need_rs:
+                ok = A["rs63"][i] > 0 and A["rs20"][i] > 0
+            if ok:
+                sig = dict(sig, t1=round_near(sig["entry"] + t1_r * sig["risk"]),
+                           t2=round_near(sig["entry"] + t2_r * sig["risk"]))
+                res = simulate(A, i, sig, max_hold=max_hold, trail=trail)
                 if res["state"] == "closed":
+                    net = res["r"] - cost_pct / sig["risk_pct"]
                     trades.append({"ticker": t, "date": sig["signal_date"], "kind": sig["kind"],
-                                   "score": sig["score_tech"], "r": res["r"], "how": res["how"],
+                                   "score": sig["score_tech"], "r": round(net, 2), "how": res["how"],
                                    "bars": res["exit_idx"] - (i + 1)})
                     i = res["exit_idx"] + 1
                     continue
