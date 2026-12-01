@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "scan = today's swing ideas, backtest = replay the rules over ~5 years"
+        description: "scan = today's ideas, backtest = replay the rules, experiment = test rule variants on unseen data"
         type: choice
-        options: [scan, backtest]
+        options: [scan, backtest, experiment]
         default: scan
       tickers:
         description: "Optional: scan only these (e.g. CBA.AX BHP.AX). Empty = asx20.txt"
@@ -43,6 +43,8 @@ jobs:
         run: |
           if [ "${{ github.event.inputs.mode }}" = "backtest" ]; then
             python -u swing_agent.py --backtest
+          elif [ "${{ github.event.inputs.mode }}" = "experiment" ]; then
+            python -u swing_agent.py --experiment
           else
             python -u swing_agent.py
           fi
