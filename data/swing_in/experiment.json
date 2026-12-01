@@ -1,0 +1,194 @@
+{
+  "cut": "2024-12-09",
+  "variants": {
+    "A  baseline (as live)": {
+      "in_sample": {
+        "avg_loss": -1.06,
+        "avg_r": -0.03,
+        "avg_win": 1.19,
+        "max_dd_r": 35.0,
+        "n": 354,
+        "profit_factor": 0.95,
+        "win_pct": 45.8
+      },
+      "out_of_sample": {
+        "avg_loss": -1.1,
+        "avg_r": -0.35,
+        "avg_win": 1.03,
+        "max_dd_r": 51.5,
+        "n": 145,
+        "profit_factor": 0.51,
+        "win_pct": 35.2
+      },
+      "pass": false
+    },
+    "B  only when the index is healthy": {
+      "in_sample": {
+        "avg_loss": -1.05,
+        "avg_r": -0.0,
+        "avg_win": 1.15,
+        "max_dd_r": 26.0,
+        "n": 305,
+        "profit_factor": 0.99,
+        "win_pct": 47.5
+      },
+      "out_of_sample": {
+        "avg_loss": -1.09,
+        "avg_r": -0.29,
+        "avg_win": 1.03,
+        "max_dd_r": 27.8,
+        "n": 80,
+        "profit_factor": 0.57,
+        "win_pct": 37.5
+      },
+      "pass": false
+    },
+    "C  B + stock beats index": {
+      "in_sample": {
+        "avg_loss": -1.01,
+        "avg_r": 0.08,
+        "avg_win": 1.21,
+        "max_dd_r": 18.0,
+        "n": 215,
+        "profit_factor": 1.16,
+        "win_pct": 49.3
+      },
+      "out_of_sample": {
+        "avg_loss": -1.07,
+        "avg_r": -0.29,
+        "avg_win": 1.15,
+        "max_dd_r": 22.5,
+        "n": 48,
+        "profit_factor": 0.59,
+        "win_pct": 35.4
+      },
+      "pass": false
+    },
+    "D  C, no reversal setup": {
+      "in_sample": {
+        "avg_loss": -1.01,
+        "avg_r": 0.08,
+        "avg_win": 1.21,
+        "max_dd_r": 18.0,
+        "n": 215,
+        "profit_factor": 1.16,
+        "win_pct": 49.3
+      },
+      "out_of_sample": {
+        "avg_loss": -1.07,
+        "avg_r": -0.29,
+        "avg_win": 1.15,
+        "max_dd_r": 22.5,
+        "n": 48,
+        "profit_factor": 0.59,
+        "win_pct": 35.4
+      },
+      "pass": false
+    },
+    "E  C + trailing stop (3 ATR) after T1": {
+      "in_sample": {
+        "avg_loss": -1.13,
+        "avg_r": 0.16,
+        "avg_win": 1.37,
+        "max_dd_r": 16.5,
+        "n": 196,
+        "profit_factor": 1.28,
+        "win_pct": 51.5
+      },
+      "out_of_sample": {
+        "avg_loss": -1.19,
+        "avg_r": -0.37,
+        "avg_win": 1.22,
+        "max_dd_r": 20.2,
+        "n": 41,
+        "profit_factor": 0.53,
+        "win_pct": 34.1
+      },
+      "pass": false
+    },
+    "F  C with 2R/4R targets, 25 day hold": {
+      "in_sample": {
+        "avg_loss": -1.11,
+        "avg_r": 0.16,
+        "avg_win": 1.73,
+        "max_dd_r": 18.1,
+        "n": 197,
+        "profit_factor": 1.26,
+        "win_pct": 44.7
+      },
+      "out_of_sample": {
+        "avg_loss": -1.16,
+        "avg_r": -0.32,
+        "avg_win": 1.46,
+        "max_dd_r": 19.6,
+        "n": 47,
+        "profit_factor": 0.59,
+        "win_pct": 31.9
+      },
+      "pass": false
+    },
+    "G  C, tight 1R/2R targets": {
+      "in_sample": {
+        "avg_loss": -1.08,
+        "avg_r": 0.01,
+        "avg_win": 0.82,
+        "max_dd_r": 15.5,
+        "n": 217,
+        "profit_factor": 1.02,
+        "win_pct": 57.1
+      },
+      "out_of_sample": {
+        "avg_loss": -1.06,
+        "avg_r": -0.31,
+        "avg_win": 0.78,
+        "max_dd_r": 19.9,
+        "n": 49,
+        "profit_factor": 0.51,
+        "win_pct": 40.8
+      },
+      "pass": false
+    },
+    "H  pullback only, healthy + beats index": {
+      "in_sample": {
+        "avg_loss": -0.99,
+        "avg_r": 0.33,
+        "avg_win": 1.39,
+        "max_dd_r": 3.4,
+        "n": 47,
+        "profit_factor": 1.74,
+        "win_pct": 55.3
+      },
+      "out_of_sample": {
+        "avg_loss": -1.23,
+        "avg_r": 0.38,
+        "avg_win": 1.3,
+        "max_dd_r": 3.6,
+        "n": 11,
+        "profit_factor": 1.86,
+        "win_pct": 63.6
+      },
+      "pass": false
+    },
+    "I  breakout only, healthy + beats index": {
+      "in_sample": {
+        "avg_loss": -1.02,
+        "avg_r": 0.02,
+        "avg_win": 1.17,
+        "max_dd_r": 20.7,
+        "n": 173,
+        "profit_factor": 1.03,
+        "win_pct": 47.4
+      },
+      "out_of_sample": {
+        "avg_loss": -1.05,
+        "avg_r": -0.46,
+        "avg_win": 0.99,
+        "max_dd_r": 19.6,
+        "n": 38,
+        "profit_factor": 0.38,
+        "win_pct": 28.9
+      },
+      "pass": false
+    }
+  }
+}
