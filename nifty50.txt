@@ -1,0 +1,57 @@
+# Nifty 50 universe for the India swing scanner (MARKET=IN). Yahoo tickers end in .NS.
+#
+# IMPORTANT: NSE rebalances the Nifty 50 twice a year (March and September) and names change
+# (for example Tata Motors was split in 2025, Zomato became Eternal). This list is from memory:
+# compare it with niftyindices.com and fix any ticker that Yahoo cannot find. The scan reports
+# "No data for: ..." at the bottom of its message for any bad ticker, so mistakes are visible.
+
+ADANIENT.NS      # Adani Enterprises
+ADANIPORTS.NS    # Adani Ports
+APOLLOHOSP.NS    # Apollo Hospitals
+ASIANPAINT.NS    # Asian Paints
+AXISBANK.NS      # Axis Bank
+BAJAJ-AUTO.NS    # Bajaj Auto
+BAJFINANCE.NS    # Bajaj Finance
+BAJAJFINSV.NS    # Bajaj Finserv
+BEL.NS           # Bharat Electronics
+BHARTIARTL.NS    # Bharti Airtel
+CIPLA.NS         # Cipla
+COALINDIA.NS     # Coal India
+DRREDDY.NS       # Dr Reddy's
+EICHERMOT.NS     # Eicher Motors
+ETERNAL.NS       # Eternal (formerly Zomato)
+GRASIM.NS        # Grasim
+HCLTECH.NS       # HCL Technologies
+HDFCBANK.NS      # HDFC Bank
+HDFCLIFE.NS      # HDFC Life
+HINDALCO.NS      # Hindalco
+HINDUNILVR.NS    # Hindustan Unilever
+ICICIBANK.NS     # ICICI Bank
+INDIGO.NS        # InterGlobe Aviation (IndiGo)
+INFY.NS          # Infosys
+ITC.NS           # ITC
+JIOFIN.NS        # Jio Financial
+JSWSTEEL.NS      # JSW Steel
+KOTAKBANK.NS     # Kotak Mahindra Bank
+LT.NS            # Larsen & Toubro
+M&M.NS           # Mahindra & Mahindra
+MARUTI.NS        # Maruti Suzuki
+NESTLEIND.NS     # Nestle India
+NTPC.NS          # NTPC
+ONGC.NS          # ONGC
+POWERGRID.NS     # Power Grid
+RELIANCE.NS      # Reliance Industries
+SBILIFE.NS       # SBI Life
+SBIN.NS          # State Bank of India
+SHRIRAMFIN.NS    # Shriram Finance
+SUNPHARMA.NS     # Sun Pharma
+TATACONSUM.NS    # Tata Consumer
+TATASTEEL.NS     # Tata Steel
+TCS.NS           # TCS
+TECHM.NS         # Tech Mahindra
+TITAN.NS         # Titan
+TRENT.NS         # Trent
+ULTRACEMCO.NS    # UltraTech Cement
+WIPRO.NS         # Wipro
+MAXHEALTH.NS     # Max Healthcare
+TMPV.NS          # Tata Motors Passenger Vehicles (post-demerger; check)

@@ -70,3 +70,12 @@ when the ASX 200 is healthy, only stocks beating the index, no reversals, traili
 with **brokerage and slippage included**, tuned on the first 60% of the history and judged on the
 last 40% that no rule was chosen from. A variant passes only if it is profitable in both halves.
 If none pass, don't trade the system, and don't loosen the pass rule.
+
+## India (Nifty 50)
+
+Same engine, same honest tests, separate files: `nifty50.txt`, `.github/workflows/swing-india.yml`,
+`state/swing_in_signals.json`, `data/swing_in/`. It is selected with the `MARKET=IN` setting. Differences:
+Nifty 50 is the benchmark, prices are in rupees with a 5 paise tick, costs are assumed at 0.4% per round
+trip (delivery STT 0.1% each way plus charges and slippage), and the workflow is **manual only** until a
+variant passes `experiment`. `nifty50.txt` is from memory (NSE rebalances in March and September): check it.
+Bad tickers show up as "No data for: ..." in the message.

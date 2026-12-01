@@ -1,0 +1,26 @@
+# ASX 20 universe for the swing scanner (swing_agent.py). One ticker per line, ASX needs .AX.
+#
+# IMPORTANT: S&P reviews the ASX 20 every quarter (March/June/September/December), so this list
+# drifts. Check it against the current index (ILC's holdings page is the easiest source) and edit
+# here on GitHub. Nothing else needs changing.
+
+CBA.AX    # Commonwealth Bank
+BHP.AX    # BHP
+CSL.AX    # CSL
+NAB.AX    # National Australia Bank
+WBC.AX    # Westpac
+ANZ.AX    # ANZ
+WES.AX    # Wesfarmers
+MQG.AX    # Macquarie Group
+GMG.AX    # Goodman Group
+FMG.AX    # Fortescue
+TLS.AX    # Telstra
+WDS.AX    # Woodside Energy
+WOW.AX    # Woolworths
+RIO.AX    # Rio Tinto
+TCL.AX    # Transurban
+COL.AX    # Coles
+ALL.AX    # Aristocrat Leisure
+QBE.AX    # QBE Insurance
+XRO.AX    # Xero
+REA.AX    # REA Group
