@@ -1,0 +1,45 @@
+{
+  "last_bar": "2026-12-01",
+  "signals": [
+    {
+      "atr": 0.558,
+      "blocked": false,
+      "close": 28.12,
+      "earnings_days": 79,
+      "entry": 28.14,
+      "fund_score": 76,
+      "fund_text": "ROE 19% \u00b7 earnings growth +4% \u00b7 P/E 13.1 (fwd 13.0) \u00b7 analysts: Buy (2.3) \u00b7 target -6% \u00b7 div yield 3.9%",
+      "grade": "A",
+      "headroom_r": null,
+      "kind": "breakout",
+      "max_entry": 28.4,
+      "name": "QBE.AX",
+      "reasons": [
+        "Closed above the prior 20-day high (27.60) on strong volume; not extended from the level",
+        "Trend: 20 EMA > 50 EMA > 200 SMA, price above the 200-day",
+        "Trend strength: ADX 21 with buyers in control (+DI > -DI)",
+        "MACD momentum improving",
+        "Volume 1.6x the 20-day average",
+        "Beating the ASX 200 over 3 months by +23.6 pts",
+        "Beating the ASX 200 over 1 month by +8.0 pts",
+        "Strong close near the high of the day",
+        "Breakout from a volatility squeeze"
+      ],
+      "risk": 0.88,
+      "risk_atr": 1.58,
+      "risk_pct": 3.13,
+      "score": 89,
+      "score_tech": 94,
+      "sector": "Financial Services",
+      "signal_date": "2026-12-01",
+      "signal_idx": 759,
+      "stage_sent": "",
+      "status": "pending",
+      "stop": 27.26,
+      "t1": 29.46,
+      "t2": 30.78,
+      "ticker": "QBE.AX",
+      "warnings": []
+    }
+  ]
+}

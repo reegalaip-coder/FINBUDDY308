@@ -1,0 +1,414 @@
+{
+  "ALL.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 31.976,
+      "dividendRate": 1.01,
+      "earningsGrowth": -0.123,
+      "forwardPE": 20.073854,
+      "freeCashflow": 1023512512,
+      "industry": "Gambling",
+      "numberOfAnalystOpinions": 17,
+      "payoutRatio": 0.3916,
+      "profitMargins": 0.2251,
+      "recommendationMean": 1.70588,
+      "returnOnEquity": 0.22281,
+      "revenueGrowth": -0.061,
+      "sector": "Consumer Cyclical",
+      "shortName": "ARISTOCRAT FPO [ALL]",
+      "targetMeanPrice": 71.57941,
+      "trailingEps": 2.24,
+      "trailingPE": 29.486609
+    }
+  },
+  "ANZ.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "dividendRate": 1.66,
+      "earningsGrowth": 0.575,
+      "forwardPE": 15.035768,
+      "industry": "Banks - Diversified",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.6937,
+      "profitMargins": 0.33762002,
+      "recommendationMean": 2.85714,
+      "returnOnEquity": 0.10154,
+      "revenueGrowth": 0.002,
+      "sector": "Financial Services",
+      "shortName": "ANZ GROUP FPO [ANZ]",
+      "targetMeanPrice": 37.03732,
+      "trailingEps": 2.41,
+      "trailingPE": 16.439833
+    }
+  },
+  "BHP.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 50.473,
+      "dividendRate": 2.42,
+      "earningsGrowth": -0.09,
+      "forwardPE": 15.155417,
+      "freeCashflow": 9592375296,
+      "industry": "Other Industrial Metals & Mining",
+      "numberOfAnalystOpinions": 15,
+      "payoutRatio": 0.6704,
+      "profitMargins": 0.16734,
+      "recommendationMean": 2.52941,
+      "returnOnEquity": 0.24002,
+      "revenueGrowth": 0.183,
+      "sector": "Basic Materials",
+      "shortName": "BHP GROUP FPO [BHP]",
+      "targetMeanPrice": 59.97695,
+      "trailingEps": 2.85,
+      "trailingPE": 19.526318
+    }
+  },
+  "CBA.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "dividendRate": 5.05,
+      "earningsGrowth": 0.104,
+      "forwardPE": 25.331106,
+      "industry": "Banks - Diversified",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.7596,
+      "profitMargins": 0.37003,
+      "recommendationMean": 4.78571,
+      "returnOnEquity": 0.13857001,
+      "revenueGrowth": 0.065,
+      "sector": "Financial Services",
+      "shortName": "CWLTH BANK FPO [CBA]",
+      "targetMeanPrice": 125.99332,
+      "trailingEps": 6.64,
+      "trailingPE": 25.811747
+    }
+  },
+  "COL.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 250.684,
+      "dividendRate": 0.74,
+      "earningsGrowth": 0.149,
+      "forwardPE": 21.850065,
+      "freeCashflow": 1769124992,
+      "industry": "Grocery Stores",
+      "numberOfAnalystOpinions": 15,
+      "payoutRatio": 0.899,
+      "profitMargins": 0.02384,
+      "recommendationMean": 2.73333,
+      "returnOnEquity": 0.28122,
+      "revenueGrowth": 0.03,
+      "sector": "Consumer Defensive",
+      "shortName": "COLESGROUP FPO [COL]",
+      "targetMeanPrice": 22.17802,
+      "trailingEps": 0.81,
+      "trailingPE": 27.012344
+    }
+  },
+  "CSL.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 66.818,
+      "dividendRate": 4.05,
+      "forwardPE": 21.880095,
+      "freeCashflow": 1892875008,
+      "industry": "Biotechnology",
+      "numberOfAnalystOpinions": 17,
+      "payoutRatio": 0.45119998,
+      "profitMargins": -0.16326,
+      "recommendationMean": 2.41176,
+      "returnOnEquity": -0.15835,
+      "revenueGrowth": 0.055,
+      "sector": "Healthcare",
+      "shortName": "CSL FPO [CSL]",
+      "targetMeanPrice": 202.72552,
+      "trailingEps": -7.9
+    }
+  },
+  "FMG.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 29.296,
+      "dividendRate": 1.08,
+      "earningsGrowth": -0.475,
+      "forwardPE": 15.425658,
+      "freeCashflow": 3169250048,
+      "industry": "Other Industrial Metals & Mining",
+      "numberOfAnalystOpinions": 17,
+      "payoutRatio": 0.86620003,
+      "profitMargins": 0.16916001,
+      "recommendationMean": 3.41176,
+      "returnOnEquity": 0.14229,
+      "revenueGrowth": 0.079,
+      "sector": "Basic Materials",
+      "shortName": "FORTESCUE FPO [FMG]",
+      "targetMeanPrice": 16.10486,
+      "trailingEps": 1.37,
+      "trailingPE": 10.350365
+    }
+  },
+  "GMG.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 24.415,
+      "dividendRate": 0.3,
+      "earningsGrowth": 1.146,
+      "forwardPE": 17.812487,
+      "freeCashflow": 2988800000,
+      "industry": "REIT - Diversified",
+      "numberOfAnalystOpinions": 16,
+      "payoutRatio": 0.22569999,
+      "profitMargins": 0.68439,
+      "recommendationMean": 1.625,
+      "returnOnEquity": 0.115159996,
+      "revenueGrowth": 0.658,
+      "sector": "Real Estate",
+      "shortName": "GOOD GROUP STAPLED [GMG]",
+      "targetMeanPrice": 33.67,
+      "trailingEps": 1.33,
+      "trailingPE": 21.36842
+    }
+  },
+  "MQG.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "numberOfAnalystOpinions": 13,
+      "recommendationMean": 2.21429,
+      "shortName": "MACQ GROUP FPO [MQG]",
+      "targetMeanPrice": 257.9903
+    }
+  },
+  "NAB.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "dividendRate": 1.7,
+      "earningsGrowth": 0.103,
+      "forwardPE": 15.695285,
+      "industry": "Banks - Diversified",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.8582,
+      "profitMargins": 0.29683,
+      "recommendationMean": 2.85714,
+      "returnOnEquity": 0.096920006,
+      "revenueGrowth": -0.031,
+      "sector": "Financial Services",
+      "shortName": "NAT. BANK FPO [NAB]",
+      "targetMeanPrice": 36.97405,
+      "trailingEps": 1.98,
+      "trailingPE": 18.838383
+    }
+  },
+  "QBE.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 37.604,
+      "dividendRate": 1.11,
+      "earningsGrowth": 0.042,
+      "forwardPE": 13.033301,
+      "freeCashflow": 3444999936,
+      "industry": "Insurance - Property & Casualty",
+      "numberOfAnalystOpinions": 11,
+      "payoutRatio": 0.5127,
+      "profitMargins": 0.11148,
+      "recommendationMean": 2.27273,
+      "returnOnEquity": 0.19285,
+      "revenueGrowth": 0.083,
+      "sector": "Financial Services",
+      "shortName": "QBE INSUR. FPO [QBE]",
+      "targetMeanPrice": 26.51818,
+      "trailingEps": 2.15,
+      "trailingPE": 13.079069
+    }
+  },
+  "REA.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 3.961,
+      "dividendRate": 3.46,
+      "forwardPE": 24.884495,
+      "freeCashflow": 515700000,
+      "industry": "Internet Content & Information",
+      "numberOfAnalystOpinions": 15,
+      "payoutRatio": 0.5131,
+      "profitMargins": 0.27902,
+      "recommendationMean": 2.46667,
+      "returnOnEquity": 0.34877,
+      "sector": "Communication Services",
+      "shortName": "REA GROUP FPO [REA]",
+      "targetMeanPrice": 191.25667,
+      "trailingEps": 5.08,
+      "trailingPE": 31.584646
+    }
+  },
+  "RIO.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 31.872,
+      "dividendRate": 6.63,
+      "earningsGrowth": 0.469,
+      "forwardPE": 13.057824,
+      "freeCashflow": 3595500032,
+      "industry": "Other Industrial Metals & Mining",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.5344,
+      "profitMargins": 0.19584998,
+      "recommendationMean": 2.33333,
+      "returnOnEquity": 0.19312,
+      "revenueGrowth": 0.155,
+      "sector": "Basic Materials",
+      "shortName": "RIO TINTO FPO [RIO]",
+      "targetMeanPrice": 175.36632,
+      "trailingEps": 10.9,
+      "trailingPE": 13.361468
+    }
+  },
+  "TCL.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 270.739,
+      "dividendRate": 0.7,
+      "earningsGrowth": -0.624,
+      "forwardPE": 79.58351,
+      "freeCashflow": 1068625024,
+      "industry": "Infrastructure Operations",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 5.8974,
+      "profitMargins": 0.09397,
+      "recommendationMean": 3.35714,
+      "returnOnEquity": 0.04974,
+      "revenueGrowth": -0.098,
+      "sector": "Industrials",
+      "shortName": "TRANSURBAN STAPLED [TCL]",
+      "targetMeanPrice": 13.69071,
+      "trailingEps": 0.12,
+      "trailingPE": 126.75
+    }
+  },
+  "TLS.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 126.278,
+      "dividendRate": 0.21,
+      "earningsGrowth": 0.009,
+      "forwardPE": 22.835436,
+      "freeCashflow": 3436624896,
+      "industry": "Telecom Services",
+      "numberOfAnalystOpinions": 15,
+      "payoutRatio": 1.005,
+      "profitMargins": 0.09770001,
+      "returnOnEquity": 0.15373,
+      "revenueGrowth": -0.02,
+      "sector": "Communication Services",
+      "shortName": "TELSTRA FPO [TLS]",
+      "targetMeanPrice": 5.03133,
+      "trailingEps": 0.2,
+      "trailingPE": 26.15
+    }
+  },
+  "WBC.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "dividendRate": 1.54,
+      "earningsGrowth": 0.001,
+      "forwardPE": 16.957754,
+      "industry": "Banks - Diversified",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.7743,
+      "profitMargins": 0.31340998,
+      "recommendationMean": 3.71429,
+      "returnOnEquity": 0.0946,
+      "revenueGrowth": -0.064,
+      "sector": "Financial Services",
+      "shortName": "WESTPAC FPO [WBC]",
+      "targetMeanPrice": 33.14275,
+      "trailingEps": 2.01,
+      "trailingPE": 18.119402
+    }
+  },
+  "WDS.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 32.758,
+      "dividendRate": 1.63,
+      "earningsGrowth": 0.269,
+      "forwardPE": 11.134535,
+      "freeCashflow": 562499968,
+      "industry": "Oil & Gas E&P",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.6807,
+      "profitMargins": 0.22211,
+      "recommendationMean": 2.57143,
+      "returnOnEquity": 0.07678,
+      "revenueGrowth": 0.13,
+      "sector": "Energy",
+      "shortName": "WOODSIDE FPO [WDS]",
+      "targetMeanPrice": 34.761158,
+      "trailingEps": 2.46,
+      "trailingPE": 13.313008
+    }
+  },
+  "WES.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 159.408,
+      "dividendRate": 2.22,
+      "earningsGrowth": -0.129,
+      "forwardPE": 27.41939,
+      "freeCashflow": 3584875008,
+      "industry": "Home Improvement Retail",
+      "numberOfAnalystOpinions": 13,
+      "payoutRatio": 0.84059995,
+      "profitMargins": 0.06079,
+      "recommendationMean": 3.14286,
+      "returnOnEquity": 0.33485,
+      "revenueGrowth": 0.038,
+      "sector": "Consumer Cyclical",
+      "shortName": "WESFARMER FPO [WES]",
+      "targetMeanPrice": 74.05693,
+      "trailingEps": 2.53,
+      "trailingPE": 31.197628
+    }
+  },
+  "WOW.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 335.58,
+      "dividendRate": 0.97,
+      "earningsGrowth": 2.393,
+      "forwardPE": 26.01226,
+      "freeCashflow": 2162625024,
+      "industry": "Grocery Stores",
+      "numberOfAnalystOpinions": 15,
+      "payoutRatio": 0.97300005,
+      "profitMargins": 0.01591,
+      "recommendationMean": 3.5,
+      "returnOnEquity": 0.23339,
+      "revenueGrowth": 0.038,
+      "sector": "Consumer Defensive",
+      "shortName": "WOOLWORTHS FPO [WOW]",
+      "targetMeanPrice": 40.00528,
+      "trailingEps": 0.93,
+      "trailingPE": 45.129032
+    }
+  },
+  "XRO.AX": {
+    "fetched": "2026-12-02",
+    "info": {
+      "debtToEquity": 36.378,
+      "earningsGrowth": -0.867,
+      "forwardPE": 36.877197,
+      "freeCashflow": 151417376,
+      "industry": "Software - Application",
+      "numberOfAnalystOpinions": 14,
+      "payoutRatio": 0.0,
+      "profitMargins": 0.01548,
+      "recommendationMean": 1.57143,
+      "returnOnEquity": 0.0107,
+      "revenueGrowth": 0.461,
+      "sector": "Technology",
+      "shortName": "XERO FPO [XRO]",
+      "targetMeanPrice": 109.43437,
+      "trailingEps": -0.75
+    }
+  }
+}
