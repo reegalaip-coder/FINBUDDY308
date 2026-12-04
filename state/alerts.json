@@ -49,7 +49,7 @@
   },
   "SOL-USD": {
     "bar_date": "2026-12-04",
-    "level": -2
+    "level": -3
   },
   "XRP-USD": {
     "bar_date": "2026-12-04",
@@ -64,8 +64,8 @@
     "level": 1
   },
   "^NDX": {
-    "bar_date": "2026-11-27",
-    "level": 1
+    "bar_date": "2026-12-04",
+    "level": -1
   },
   "^NSEBANK": {
     "bar_date": "2026-11-30",
