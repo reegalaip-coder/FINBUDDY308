@@ -5,15 +5,15 @@
   },
   "BTC-USD": {
     "bar_date": "2026-12-06",
-    "level": -1
+    "level": 4
   },
   "COL.AX": {
     "bar_date": "2026-12-04",
     "level": 1
   },
   "ETH-USD": {
-    "bar_date": "2026-12-05",
-    "level": -6
+    "bar_date": "2026-12-06",
+    "level": 3
   },
   "FMG.AX": {
     "bar_date": "2026-12-03",
@@ -49,11 +49,11 @@
   },
   "SOL-USD": {
     "bar_date": "2026-12-06",
-    "level": 1
+    "level": 3
   },
   "XRP-USD": {
-    "bar_date": "2026-12-05",
-    "level": -7
+    "bar_date": "2026-12-06",
+    "level": 2
   },
   "^BSESN": {
     "bar_date": "2026-11-30",
