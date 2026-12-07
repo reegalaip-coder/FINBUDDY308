@@ -1,10 +1,14 @@
 {
+  "ANZ.AX": {
+    "bar_date": "2026-12-07",
+    "level": -1
+  },
   "BHP.AX": {
     "bar_date": "2026-12-03",
     "level": 1
   },
   "BTC-USD": {
-    "bar_date": "2026-12-06",
+    "bar_date": "2026-12-07",
     "level": 4
   },
   "COL.AX": {
@@ -12,8 +16,8 @@
     "level": 1
   },
   "ETH-USD": {
-    "bar_date": "2026-12-06",
-    "level": 4
+    "bar_date": "2026-12-07",
+    "level": 5
   },
   "FMG.AX": {
     "bar_date": "2026-12-03",
@@ -48,11 +52,15 @@
     "level": -2
   },
   "SOL-USD": {
-    "bar_date": "2026-12-06",
+    "bar_date": "2026-12-07",
     "level": 4
   },
+  "WES.AX": {
+    "bar_date": "2026-12-07",
+    "level": -1
+  },
   "XRP-USD": {
-    "bar_date": "2026-12-06",
+    "bar_date": "2026-12-07",
     "level": 2
   },
   "^BSESN": {
