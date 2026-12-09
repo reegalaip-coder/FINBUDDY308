@@ -32,8 +32,8 @@
     "level": 1
   },
   "GYG.AX": {
-    "bar_date": "2026-12-08",
-    "level": -3
+    "bar_date": "2026-12-09",
+    "level": 1
   },
   "NAB.AX": {
     "bar_date": "2026-12-03",
@@ -56,7 +56,7 @@
     "level": -1
   },
   "WOW.AX": {
-    "bar_date": "2026-12-08",
+    "bar_date": "2026-12-09",
     "level": -1
   },
   "XRP-USD": {
