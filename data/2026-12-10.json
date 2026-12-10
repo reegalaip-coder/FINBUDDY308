@@ -1,0 +1,378 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 26852.44,
+      "change_pct": 0.6,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 26543.5,
+      "change_pct": -1.27,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 41.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50384.0,
+      "change_pct": -0.81,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 55.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7208.5,
+      "change_pct": -0.77,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 55.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2715.4,
+      "change_pct": -0.85,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 9096.5,
+      "change_pct": 0.13,
+      "flags": [],
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 60.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5242.1,
+      "change_pct": -0.05,
+      "flags": [],
+      "range_pos_pct": 78.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 35.54,
+      "change_pct": 0.25,
+      "flags": [
+        "Within 1% of its 52-week high"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 94.0,
+      "vs_200d": "above",
+      "rsi": 58.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25761.7,
+      "change_pct": -0.78,
+      "flags": [],
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 60.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 63957.25,
+      "change_pct": -0.53,
+      "flags": [],
+      "range_pos_pct": 94.0,
+      "vs_200d": "above",
+      "rsi": 63.0
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 73409.35,
+      "change_pct": -0.37,
+      "flags": [],
+      "range_pos_pct": 91.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22787.6,
+      "change_pct": -0.77,
+      "flags": [],
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 18138.6,
+      "change_pct": -0.63,
+      "flags": [],
+      "range_pos_pct": 91.0,
+      "vs_200d": "above",
+      "rsi": 60.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 84013.0,
+      "change_pct": -0.59,
+      "flags": [],
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 62.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 34598.95,
+      "change_pct": -1.55,
+      "flags": [],
+      "range_pos_pct": 64.0,
+      "vs_200d": "above",
+      "rsi": 64.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 152.45,
+      "change_pct": 0.13,
+      "flags": [
+        "Within 1% of its 52-week high"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 93.0,
+      "vs_200d": "above",
+      "rsi": 60.0,
+      "news": []
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 58.58,
+      "change_pct": 0.55,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 59.0,
+      "vs_200d": "below",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 172.0,
+      "change_pct": -0.43,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 58.57,
+      "change_pct": 1.33,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 68.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 152.05,
+      "change_pct": 1.48,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 31.0,
+      "vs_200d": "below",
+      "rsi": 59.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 14.28,
+      "change_pct": 0.42,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 38.01,
+      "change_pct": -0.76,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 26.0,
+      "vs_200d": "below",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 74.88,
+      "change_pct": -0.6,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 22.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 39.04,
+      "change_pct": -0.46,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 1.4,
+      "range_pos_pct": 75.0,
+      "vs_200d": "above",
+      "rsi": 30.0,
+      "news": [
+        "Australia warns of \u2018new era\u2019 in cyberattacks as 11 companies affected and Woolworths site still down",
+        "Australian Banks to Meet Regulators After Flurry of Cyberattacks",
+        "Cyber Threats Keep Me Up at Night, Aware Super CEO Says"
+      ]
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 22.26,
+      "change_pct": -0.98,
+      "flags": [],
+      "volume_x": 1.8,
+      "range_pos_pct": 51.0,
+      "vs_200d": "below",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.06,
+      "change_pct": 1.04,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 41.0,
+      "vs_200d": "below",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 40.1,
+      "change_pct": -0.25,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 25.14,
+      "change_pct": -2.41,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 70.0,
+      "vs_200d": "above",
+      "rsi": 40.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 47873.5,
+      "change_pct": -5.05,
+      "flags": [
+        "Down 5.1% on the day"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 31.0,
+      "news": [
+        "Google's new quantum research looks very bad for bitcoin. Here's why.",
+        "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+        "Filing shows GameStop sold all of its bitcoin as of Oct. 31"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1460.83,
+      "change_pct": -3.23,
+      "flags": [
+        "Down 3.2% on the day"
+      ],
+      "volume_x": 0.9,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 34.0,
+      "news": [
+        "While Crypto ETFs Bleed, One Fund Just Absorbed 1.66% of Its Asset's Market Cap",
+        "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
+        "Why iShares Ethereum Trust ETF Was a Winner on Wednesday"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 59.76,
+      "change_pct": -4.21,
+      "flags": [
+        "Down 4.2% on the day"
+      ],
+      "volume_x": 1.0,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 34.0,
+      "news": [
+        "How Bitcoin\u2019s \u2018Crisis of Confidence\u2019 Could Become ETH\u2019s \u2018Huge Opportunity\u2019",
+        "Coinbase (COIN) is Winning Big. Here\u2019s What Propelled the Rally",
+        "1. Crypto Market Today, Dec. 9: Bitcoin Climbs Past $50,000 as Fed Raises Rates and Wall Street Gets a Major Crypto Policy Boost"
+      ]
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.8,
+      "change_pct": -1.84,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 8.0,
+      "vs_200d": "below",
+      "rsi": 33.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3784.2,
+      "change_pct": -0.46,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 15.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 45.22,
+      "change_pct": -0.54,
+      "flags": [
+        "Volume 6.5x the 20-day average"
+      ],
+      "volume_x": 6.5,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 44.0,
+      "news": [
+        "Franco Nevada (TSX:FNV) Stock May Trade At A Discount As Its 171% Run Continues",
+        "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+        "What Hycroft Mining Holding (HYMC)'s POX Processing Decision Means For Shareholders"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
