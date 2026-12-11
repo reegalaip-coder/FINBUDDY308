@@ -1,15 +1,23 @@
 {
+  "A200.AX": {
+    "bar_date": "2026-12-11",
+    "level": -1
+  },
   "ANZ.AX": {
-    "bar_date": "2026-12-07",
+    "bar_date": "2026-12-11",
     "level": -1
   },
   "BHP.AX": {
     "bar_date": "2026-12-11",
-    "level": -1
+    "level": -2
   },
   "BTC-USD": {
     "bar_date": "2026-12-11",
     "level": -3
+  },
+  "CBA.AX": {
+    "bar_date": "2026-12-11",
+    "level": -1
   },
   "COL.AX": {
     "bar_date": "2026-12-04",
@@ -25,7 +33,7 @@
   },
   "FMG.AX": {
     "bar_date": "2026-12-11",
-    "level": -1
+    "level": -2
   },
   "GC=F": {
     "bar_date": "2026-12-10",
@@ -37,6 +45,14 @@
   },
   "GYG.AX": {
     "bar_date": "2026-12-10",
+    "level": -1
+  },
+  "ILC.AX": {
+    "bar_date": "2026-12-11",
+    "level": -1
+  },
+  "NAB.AX": {
+    "bar_date": "2026-12-11",
     "level": -1
   },
   "NQ=F": {
@@ -60,7 +76,7 @@
     "level": -3
   },
   "WES.AX": {
-    "bar_date": "2026-12-07",
+    "bar_date": "2026-12-11",
     "level": -1
   },
   "WOW.AX": {
@@ -73,6 +89,14 @@
   },
   "YM=F": {
     "bar_date": "2026-12-10",
+    "level": -1
+  },
+  "^ATLI": {
+    "bar_date": "2026-12-11",
+    "level": -1
+  },
+  "^AXJO": {
+    "bar_date": "2026-12-11",
     "level": -1
   },
   "^CNXIT": {
