@@ -4,52 +4,60 @@
     "level": -1
   },
   "BHP.AX": {
-    "bar_date": "2026-12-03",
-    "level": 1
+    "bar_date": "2026-12-11",
+    "level": -1
   },
   "BTC-USD": {
-    "bar_date": "2026-12-10",
-    "level": 1
+    "bar_date": "2026-12-11",
+    "level": -3
   },
   "COL.AX": {
     "bar_date": "2026-12-04",
     "level": 1
   },
-  "ETH-USD": {
+  "ES=F": {
     "bar_date": "2026-12-10",
-    "level": 1
+    "level": -1
+  },
+  "ETH-USD": {
+    "bar_date": "2026-12-11",
+    "level": -2
   },
   "FMG.AX": {
-    "bar_date": "2026-12-03",
-    "level": 1
+    "bar_date": "2026-12-11",
+    "level": -1
   },
   "GC=F": {
-    "bar_date": "2026-12-04",
+    "bar_date": "2026-12-10",
     "level": -1
   },
   "GMG.AX": {
-    "bar_date": "2026-12-03",
-    "level": 1
+    "bar_date": "2026-12-11",
+    "level": -1
   },
   "GYG.AX": {
     "bar_date": "2026-12-10",
     "level": -1
   },
-  "NAB.AX": {
-    "bar_date": "2026-12-03",
-    "level": 1
-  },
   "NQ=F": {
-    "bar_date": "2026-12-04",
+    "bar_date": "2026-12-10",
+    "level": -1
+  },
+  "RIO.AX": {
+    "bar_date": "2026-12-11",
+    "level": -1
+  },
+  "RTY=F": {
+    "bar_date": "2026-12-10",
     "level": -1
   },
   "SI=F": {
-    "bar_date": "2026-12-09",
-    "level": 1
+    "bar_date": "2026-12-10",
+    "level": -2
   },
   "SOL-USD": {
-    "bar_date": "2026-12-10",
-    "level": 1
+    "bar_date": "2026-12-11",
+    "level": -3
   },
   "WES.AX": {
     "bar_date": "2026-12-07",
@@ -60,15 +68,19 @@
     "level": -1
   },
   "XRP-USD": {
+    "bar_date": "2026-12-11",
+    "level": -2
+  },
+  "YM=F": {
     "bar_date": "2026-12-10",
-    "level": 1
+    "level": -1
   },
   "^CNXIT": {
     "bar_date": "2026-12-07",
     "level": 2
   },
   "^NDX": {
-    "bar_date": "2026-12-04",
+    "bar_date": "2026-12-10",
     "level": -1
   }
 }
