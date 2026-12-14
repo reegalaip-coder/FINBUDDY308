@@ -19,6 +19,10 @@
     "bar_date": "2026-12-11",
     "level": -1
   },
+  "COL.AX": {
+    "bar_date": "2026-12-14",
+    "level": 1
+  },
   "ES=F": {
     "bar_date": "2026-12-10",
     "level": -1
@@ -76,8 +80,8 @@
     "level": -1
   },
   "WOW.AX": {
-    "bar_date": "2026-12-09",
-    "level": -1
+    "bar_date": "2026-12-14",
+    "level": -2
   },
   "XRP-USD": {
     "bar_date": "2026-12-11",
