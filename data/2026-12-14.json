@@ -1,0 +1,369 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 26312.85,
+      "change_pct": 1.28,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 41.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 26460.5,
+      "change_pct": 0.52,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 40.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 49768.0,
+      "change_pct": 1.5,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 48.0,
+      "vs_200d": "below",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7114.25,
+      "change_pct": 0.64,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 49.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2683.5,
+      "change_pct": 1.4,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 39.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8865.7,
+      "change_pct": -0.1,
+      "flags": [],
+      "range_pos_pct": 55.0,
+      "vs_200d": "above",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5093.5,
+      "change_pct": -0.28,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "range_pos_pct": 56.0,
+      "vs_200d": "below",
+      "rsi": 41.0,
+      "news": []
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.48,
+      "change_pct": -0.35,
+      "flags": [],
+      "volume_x": 2.0,
+      "range_pos_pct": 74.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25842.5,
+      "change_pct": -0.31,
+      "flags": [],
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 61.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 64152.3,
+      "change_pct": -0.62,
+      "flags": [
+        "Within 1% of its 52-week high"
+      ],
+      "range_pos_pct": 96.0,
+      "vs_200d": "above",
+      "rsi": 62.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 73107.6,
+      "change_pct": -0.69,
+      "flags": [],
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22758.25,
+      "change_pct": -0.26,
+      "flags": [],
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 18069.4,
+      "change_pct": -0.1,
+      "flags": [],
+      "range_pos_pct": 89.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 84330.76,
+      "change_pct": -0.32,
+      "flags": [],
+      "range_pos_pct": 90.0,
+      "vs_200d": "above",
+      "rsi": 62.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 33930.2,
+      "change_pct": -0.76,
+      "flags": [],
+      "range_pos_pct": 59.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 148.53,
+      "change_pct": -0.07,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 69.0,
+      "vs_200d": "above",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 58.88,
+      "change_pct": 1.89,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.4,
+      "range_pos_pct": 61.0,
+      "vs_200d": "above",
+      "rsi": 49.0,
+      "news": []
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 167.61,
+      "change_pct": 0.25,
+      "flags": [
+        "50-day average crossed above the 200-day (golden cross)"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 66.0,
+      "vs_200d": "above",
+      "rsi": 46.0,
+      "news": []
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 56.21,
+      "change_pct": 0.2,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 58.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 147.68,
+      "change_pct": 0.52,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 23.0,
+      "vs_200d": "below",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.37,
+      "change_pct": -2.34,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.7,
+      "change_pct": -0.05,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 15.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 73.87,
+      "change_pct": 0.74,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 17.0,
+      "vs_200d": "below",
+      "rsi": 35.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 37.32,
+      "change_pct": -4.72,
+      "flags": [
+        "Down 4.7% on the day",
+        "Volume 2.1x the 20-day average",
+        "Closed below its 200-day average",
+        "RSI 24 (oversold zone)"
+      ],
+      "volume_x": 2.1,
+      "range_pos_pct": 63.0,
+      "vs_200d": "below",
+      "rsi": 24.0,
+      "news": [
+        "Australia's Woolworths says cyberattack costs millions in sales",
+        "Woolworths says online shopping remains shut after cyberattack, resumption unclear",
+        "Australia Cyberassault Escalates With Origin Hack and More Leaks"
+      ]
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 22.9,
+      "change_pct": 2.78,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 1.6,
+      "range_pos_pct": 65.0,
+      "vs_200d": "above",
+      "rsi": 61.0,
+      "news": []
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 27.29,
+      "change_pct": 0.07,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 31.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 38.58,
+      "change_pct": -0.36,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 68.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 24.66,
+      "change_pct": -1.67,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 66.0,
+      "vs_200d": "above",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 46799.91,
+      "change_pct": -1.65,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1461.97,
+      "change_pct": -0.51,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 57.2,
+      "change_pct": -0.48,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 1.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.78,
+      "change_pct": -1.3,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3713.0,
+      "change_pct": -0.82,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 42.95,
+      "change_pct": -0.79,
+      "flags": [
+        "Volume 3.0x the 20-day average"
+      ],
+      "volume_x": 3.0,
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 39.0,
+      "news": [
+        "Sky Gold buys Switchback silver-copper property",
+        "Rio Tinto Surpasses Capital Release Target, Expects Higher Production",
+        "Gold Slips on Rate-Hike Bets, With Focus on PPI Data"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
