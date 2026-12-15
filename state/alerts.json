@@ -40,19 +40,19 @@
     "level": -1
   },
   "GMG.AX": {
-    "bar_date": "2026-12-11",
-    "level": -1
+    "bar_date": "2026-12-15",
+    "level": 2
   },
   "GYG.AX": {
-    "bar_date": "2026-12-10",
-    "level": -1
+    "bar_date": "2026-12-15",
+    "level": 1
   },
   "ILC.AX": {
     "bar_date": "2026-12-11",
     "level": -1
   },
   "NAB.AX": {
-    "bar_date": "2026-12-11",
+    "bar_date": "2026-12-15",
     "level": -1
   },
   "NQ=F": {
@@ -68,8 +68,8 @@
     "level": -1
   },
   "SI=F": {
-    "bar_date": "2026-12-14",
-    "level": -1
+    "bar_date": "2026-12-15",
+    "level": 1
   },
   "SOL-USD": {
     "bar_date": "2026-12-14",
@@ -98,10 +98,6 @@
   "^AXJO": {
     "bar_date": "2026-12-11",
     "level": -1
-  },
-  "^CNXIT": {
-    "bar_date": "2026-12-07",
-    "level": 2
   },
   "^NDX": {
     "bar_date": "2026-12-10",
