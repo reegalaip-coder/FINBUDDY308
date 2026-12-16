@@ -4,7 +4,7 @@
     "level": -1
   },
   "ANZ.AX": {
-    "bar_date": "2026-12-11",
+    "bar_date": "2026-12-16",
     "level": -1
   },
   "BHP.AX": {
@@ -16,8 +16,8 @@
     "level": -1
   },
   "CBA.AX": {
-    "bar_date": "2026-12-11",
-    "level": -1
+    "bar_date": "2026-12-16",
+    "level": -2
   },
   "COL.AX": {
     "bar_date": "2026-12-14",
@@ -52,7 +52,7 @@
     "level": -1
   },
   "NAB.AX": {
-    "bar_date": "2026-12-15",
+    "bar_date": "2026-12-16",
     "level": -1
   },
   "NQ=F": {
@@ -76,7 +76,7 @@
     "level": -1
   },
   "WES.AX": {
-    "bar_date": "2026-12-11",
+    "bar_date": "2026-12-16",
     "level": -1
   },
   "WOW.AX": {
@@ -92,11 +92,15 @@
     "level": -1
   },
   "^ATLI": {
-    "bar_date": "2026-12-11",
+    "bar_date": "2026-12-16",
     "level": -1
   },
   "^AXJO": {
     "bar_date": "2026-12-11",
+    "level": -1
+  },
+  "^CNXIT": {
+    "bar_date": "2026-12-16",
     "level": -1
   },
   "^NDX": {
