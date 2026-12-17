@@ -16,8 +16,8 @@
     "level": 2
   },
   "CBA.AX": {
-    "bar_date": "2026-12-16",
-    "level": -2
+    "bar_date": "2026-12-18",
+    "level": 1
   },
   "COL.AX": {
     "bar_date": "2026-12-14",
@@ -32,7 +32,7 @@
     "level": 4
   },
   "FMG.AX": {
-    "bar_date": "2026-12-17",
+    "bar_date": "2026-12-18",
     "level": -1
   },
   "GC=F": {
