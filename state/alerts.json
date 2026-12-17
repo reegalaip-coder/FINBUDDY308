@@ -24,15 +24,15 @@
     "level": 1
   },
   "ES=F": {
-    "bar_date": "2026-12-10",
-    "level": -1
+    "bar_date": "2026-12-16",
+    "level": 1
   },
   "ETH-USD": {
     "bar_date": "2026-12-16",
     "level": -1
   },
   "FMG.AX": {
-    "bar_date": "2026-12-14",
+    "bar_date": "2026-12-17",
     "level": -1
   },
   "GC=F": {
@@ -80,8 +80,8 @@
     "level": -1
   },
   "WOW.AX": {
-    "bar_date": "2026-12-14",
-    "level": -2
+    "bar_date": "2026-12-17",
+    "level": -1
   },
   "XRP-USD": {
     "bar_date": "2026-12-14",
@@ -104,7 +104,7 @@
     "level": -1
   },
   "^NDX": {
-    "bar_date": "2026-12-10",
-    "level": -1
+    "bar_date": "2026-12-16",
+    "level": 1
   }
 }
