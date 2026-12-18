@@ -1,0 +1,403 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 27406.29,
+      "change_pct": 4.39,
+      "flags": [
+        "Up 4.4% on the day"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 54.0,
+      "vs_200d": "below",
+      "rsi": 53.0,
+      "news": [
+        "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce \u2014 NVDA, MU, MRNA, GOOG In Focus",
+        "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+        "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell"
+      ]
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 27482.75,
+      "change_pct": 4.7,
+      "flags": [
+        "Up 4.7% on the day"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 52.0,
+      "vs_200d": "below",
+      "rsi": 53.0,
+      "news": []
+    },
+    {
+      "ticker": "YM=F",
+      "price": 49375.0,
+      "change_pct": 3.0,
+      "flags": [
+        "Up 3.0% on the day"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 44.0,
+      "news": []
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7237.5,
+      "change_pct": 3.8,
+      "flags": [
+        "Up 3.8% on the day"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 57.0,
+      "vs_200d": "below",
+      "rsi": 49.0,
+      "news": []
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2687.5,
+      "change_pct": 3.09,
+      "flags": [
+        "Up 3.1% on the day"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 40.0,
+      "vs_200d": "below",
+      "rsi": 47.0,
+      "news": []
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8777.0,
+      "change_pct": 0.63,
+      "flags": [],
+      "range_pos_pct": 45.0,
+      "vs_200d": "below",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 4982.7,
+      "change_pct": 0.48,
+      "flags": [],
+      "range_pos_pct": 37.0,
+      "vs_200d": "below",
+      "rsi": 35.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 33.71,
+      "change_pct": 0.57,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 56.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25666.7,
+      "change_pct": -0.9,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 84.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 63250.95,
+      "change_pct": -1.3,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 89.0,
+      "vs_200d": "above",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 72738.85,
+      "change_pct": -0.84,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22660.15,
+      "change_pct": -0.73,
+      "flags": [],
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17937.05,
+      "change_pct": -0.56,
+      "flags": [],
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 83537.32,
+      "change_pct": -1.09,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 84.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 32949.8,
+      "change_pct": -2.71,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 52.0,
+      "vs_200d": "above",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 146.9,
+      "change_pct": 0.49,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 59.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 61.28,
+      "change_pct": 1.79,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 76.0,
+      "vs_200d": "above",
+      "rsi": 61.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 156.48,
+      "change_pct": 1.33,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 36.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 57.26,
+      "change_pct": 1.66,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 61.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 147.14,
+      "change_pct": 0.84,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 22.0,
+      "vs_200d": "below",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.3,
+      "change_pct": -2.24,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 1.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 34.44,
+      "change_pct": 0.15,
+      "flags": [
+        "Within 1% of its 52-week low",
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 0.5,
+      "range_pos_pct": 0.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": []
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 73.06,
+      "change_pct": 0.57,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 13.0,
+      "vs_200d": "below",
+      "rsi": 37.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 35.47,
+      "change_pct": -0.81,
+      "flags": [
+        "RSI 20 (oversold zone)"
+      ],
+      "volume_x": 0.5,
+      "range_pos_pct": 50.0,
+      "vs_200d": "below",
+      "rsi": 20.0,
+      "news": [
+        "More Than Half of Australia\u2019s Population Was Just Hit By a Major Cyberattack: What to Know as $2.3B Disappears and Cybersecurity Threats Ramp Up",
+        "Woolworths Group (ASX:WOW) Faces National Supply Chain Disruptions After Cyberattacks",
+        "Woolworths cyberattack halts online orders until new year"
+      ]
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 23.35,
+      "change_pct": -0.51,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 74.0,
+      "vs_200d": "above",
+      "rsi": 65.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.53,
+      "change_pct": 1.53,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 47.0,
+      "vs_200d": "above",
+      "rsi": 55.0,
+      "news": []
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 36.71,
+      "change_pct": 0.04,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 45.0,
+      "vs_200d": "above",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 25.4,
+      "change_pct": 1.8,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 71.0,
+      "vs_200d": "above",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 45099.82,
+      "change_pct": 2.53,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 31.0
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1445.92,
+      "change_pct": 6.41,
+      "flags": [
+        "Up 6.4% on the day"
+      ],
+      "volume_x": 1.0,
+      "range_pos_pct": 8.0,
+      "vs_200d": "below",
+      "rsi": 40.0,
+      "news": [
+        "Exchanges move coins off exposed keys, \nEthereum's Drake warns of a worse attack",
+        "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last",
+        "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development"
+      ]
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 56.32,
+      "change_pct": 4.0,
+      "flags": [
+        "Up 4.0% on the day"
+      ],
+      "volume_x": 0.7,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 34.0,
+      "news": [
+        "Solana Labs co-founder says post-quantum finality could arrive on Solana by Q1 2027",
+        "Why Crypto\u2019s Next Big Trading Innovation Could Take Over Wall Street",
+        "S&P Rates Ethereum Safest Network for DeFi Lending, Base Ranks Last"
+      ]
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.77,
+      "change_pct": 5.21,
+      "flags": [
+        "Up 5.2% on the day"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 37.0,
+      "news": [
+        "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
+        "How Much XRP Would You Need to Have $50,000 if XRP Gets Back to Its High?",
+        "Can XRP Really Make Holders Rich Enough to Quit Their Jobs? Ripple\u2019s David Schwartz Reacts"
+      ]
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3707.7,
+      "change_pct": 1.89,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 11.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 43.42,
+      "change_pct": 4.93,
+      "flags": [
+        "Up 4.9% on the day"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 44.0,
+      "news": [
+        "Basic Materials Roundup: Market Talk",
+        "Gold Futures Bounce Back As U.S. Dollar Relents",
+        "AG Set to Become a Leading Silver Producer With EXK Buyout Deal"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": "Cryptocurrencies and equity index futures saw broad gains today. Ethereum led major movers, jumping 6.41% to $1,445.92 amid headlines of an S&P report rating it the safest DeFi lending network and noted SEC developments. XRP (+5.21%) and Solana (+4.0%) also posted strong advances. \n\nU.S. benchmark indices and futures surged, led by Nasdaq 100 futures (+4.7%) and the Nasdaq 100 (+4.39%) following tech market activity surrounding Micron earnings. Silver gained 4.93% to reach $43.42 per ounce.\n\nIn contrast, Australian equities showed notable pressure. Woolworths fell 0.81% into oversold territory (RSI 20) as cyberattacks caused national supply chain disruptions and halted online orders until the new year. Meanwhile, National Australia Bank traded near its 52-week low (within 1%) with an oversold RSI of 30."
+}
