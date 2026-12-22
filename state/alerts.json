@@ -11,16 +11,12 @@
     "bar_date": "2026-12-18",
     "level": 1
   },
-  "COL.AX": {
-    "bar_date": "2026-12-14",
-    "level": 1
-  },
   "ES=F": {
     "bar_date": "2026-12-21",
     "level": 1
   },
   "ETH-USD": {
-    "bar_date": "2026-12-21",
+    "bar_date": "2026-12-22",
     "level": -1
   },
   "FMG.AX": {
@@ -44,7 +40,7 @@
     "level": -1
   },
   "NDQ.AX": {
-    "bar_date": "2026-12-21",
+    "bar_date": "2026-12-22",
     "level": 1
   },
   "NQ=F": {
@@ -60,7 +56,7 @@
     "level": 2
   },
   "SOL-USD": {
-    "bar_date": "2026-12-21",
+    "bar_date": "2026-12-22",
     "level": -1
   },
   "WES.AX": {
@@ -72,7 +68,7 @@
     "level": -1
   },
   "XRP-USD": {
-    "bar_date": "2026-12-21",
+    "bar_date": "2026-12-22",
     "level": -1
   },
   "YM=F": {
