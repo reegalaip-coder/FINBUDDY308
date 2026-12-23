@@ -1,0 +1,373 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 27528.26,
+      "change_pct": -1.33,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 55.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 27844.5,
+      "change_pct": -1.18,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 56.0,
+      "vs_200d": "below",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50212.0,
+      "change_pct": 0.01,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 53.0,
+      "vs_200d": "below",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7387.25,
+      "change_pct": -0.37,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 67.0,
+      "vs_200d": "below",
+      "rsi": 55.0,
+      "news": []
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2699.9,
+      "change_pct": -0.63,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 42.0,
+      "vs_200d": "below",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8961.7,
+      "change_pct": 0.97,
+      "flags": [],
+      "range_pos_pct": 66.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5090.5,
+      "change_pct": 1.07,
+      "flags": [],
+      "range_pos_pct": 54.0,
+      "vs_200d": "below",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.43,
+      "change_pct": 2.08,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.4,
+      "range_pos_pct": 71.0,
+      "vs_200d": "above",
+      "rsi": 47.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25562.55,
+      "change_pct": -0.65,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 62906.95,
+      "change_pct": -1.57,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 87.0,
+      "vs_200d": "above",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 72284.4,
+      "change_pct": -1.04,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 83.0,
+      "vs_200d": "above",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22563.3,
+      "change_pct": -1.29,
+      "flags": [],
+      "range_pos_pct": 76.0,
+      "vs_200d": "above",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 18001.8,
+      "change_pct": -0.89,
+      "flags": [],
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 83277.82,
+      "change_pct": -0.45,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 54.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 32741.8,
+      "change_pct": 0.15,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 51.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 150.01,
+      "change_pct": 1.97,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 61.55,
+      "change_pct": 0.89,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 78.0,
+      "vs_200d": "above",
+      "rsi": 62.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 160.61,
+      "change_pct": 1.18,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 58.03,
+      "change_pct": 0.83,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 64.0,
+      "vs_200d": "above",
+      "rsi": 56.0,
+      "news": [
+        "TECK vs. BHP: Which Stock Should Value Investors Buy Now?",
+        "This High-Yield Stock Could Lower Its Dividends in 2027. You Should Still Buy It."
+      ]
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 148.32,
+      "change_pct": 0.54,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 24.0,
+      "vs_200d": "below",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.7,
+      "change_pct": 1.07,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 35.54,
+      "change_pct": 0.4,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 74.83,
+      "change_pct": 0.77,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 22.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 36.53,
+      "change_pct": 1.16,
+      "flags": [
+        "RSI 30 (oversold zone)"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 58.0,
+      "vs_200d": "below",
+      "rsi": 30.0,
+      "news": [
+        "Australia cyberattack a boon for Woolworths supermarket rival Coles",
+        "Coles sees sales boost from rival Woolworths\u2019 cyber disruption",
+        "Woolworths begins system recovery after cyber incidents disrupt sales"
+      ]
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 24.18,
+      "change_pct": 2.54,
+      "flags": [
+        "RSI 73 (overbought zone)"
+      ],
+      "volume_x": 0.4,
+      "range_pos_pct": 92.0,
+      "vs_200d": "above",
+      "rsi": 73.0,
+      "news": [
+        "Coles sees sales boost from rival Woolworths\u2019 cyber disruption"
+      ]
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.83,
+      "change_pct": 0.07,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 51.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 37.71,
+      "change_pct": 0.56,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 58.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.36,
+      "change_pct": 0.3,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 78.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 47300.73,
+      "change_pct": 5.15,
+      "flags": [
+        "Up 5.1% on the day"
+      ],
+      "volume_x": 0.8,
+      "range_pos_pct": 10.0,
+      "vs_200d": "below",
+      "rsi": 41.0,
+      "news": [
+        "Could a $9.9 billion bitcoin options expiry on Christmas fuel volatility?",
+        "Japan's Daiwa prepares to launch crypto trading in 2027",
+        "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave"
+      ]
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1521.9,
+      "change_pct": 2.44,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 13.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 59.09,
+      "change_pct": 1.87,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.77,
+      "change_pct": 2.16,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 40.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3615.9,
+      "change_pct": -0.55,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 40.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.68,
+      "change_pct": -0.58,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 39.0
+    }
+  ],
+  "failed": [],
+  "summary": "**Bitcoin** led gains, rising 5.15% to 47,300.73 amid headlines noting a $600 million liquidation wave and an upcoming $9.9 billion options expiry. \n\nIn retail, **Coles** rose 2.54% to 24.18, entering overbought territory (RSI 73) following reports of a sales boost caused by cyber disruptions at competitor **Woolworths**. Woolworths gained 1.16% to 36.53 as it begins system recovery, though its RSI sits in the oversold zone at 30.\n\nNotable technical movements also occurred across broader indices and commodities:\n* **ASX 20 ETF** (+2.08% to 34.43) and **BHP** (+0.83% to 58.03) both closed above their 200-day moving averages.\n* Conversely, **S&P 500 futures** fell 0.37% to 7,387.25, closing below their 200-day moving average."
+}
