@@ -5,7 +5,7 @@
   },
   "BTC-USD": {
     "bar_date": "2026-12-24",
-    "level": 1
+    "level": 2
   },
   "CBA.AX": {
     "bar_date": "2026-12-18",
@@ -57,15 +57,15 @@
   },
   "SOL-USD": {
     "bar_date": "2026-12-24",
-    "level": -1
+    "level": 2
   },
   "WOW.AX": {
     "bar_date": "2026-12-17",
     "level": -1
   },
   "XRP-USD": {
-    "bar_date": "2026-12-23",
-    "level": -1
+    "bar_date": "2026-12-24",
+    "level": 2
   },
   "YM=F": {
     "bar_date": "2026-12-18",
