@@ -1,0 +1,361 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 27865.04,
+      "change_pct": 1.22,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 59.0,
+      "vs_200d": "below",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 28105.25,
+      "change_pct": 1.05,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 60.0,
+      "vs_200d": "below",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50543.0,
+      "change_pct": 0.74,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 56.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7444.0,
+      "change_pct": 0.82,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.0,
+      "range_pos_pct": 71.0,
+      "vs_200d": "above",
+      "rsi": 57.0,
+      "news": []
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2711.5,
+      "change_pct": 0.55,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 44.0,
+      "vs_200d": "below",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 9020.5,
+      "change_pct": 1.46,
+      "flags": [],
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5130.9,
+      "change_pct": 1.64,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "range_pos_pct": 60.0,
+      "vs_200d": "above",
+      "rsi": 51.0,
+      "news": []
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.71,
+      "change_pct": 0.78,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 76.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25465.2,
+      "change_pct": -0.38,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 62739.0,
+      "change_pct": -0.27,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 86.0,
+      "vs_200d": "above",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 71826.1,
+      "change_pct": -0.63,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 80.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22422.35,
+      "change_pct": -0.62,
+      "flags": [],
+      "range_pos_pct": 73.0,
+      "vs_200d": "above",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17815.45,
+      "change_pct": -1.04,
+      "flags": [],
+      "range_pos_pct": 83.0,
+      "vs_200d": "above",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 82831.56,
+      "change_pct": -0.54,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 51.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 32772.1,
+      "change_pct": 0.09,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 52.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 151.03,
+      "change_pct": 0.57,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 85.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 62.22,
+      "change_pct": 1.29,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 62.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 161.28,
+      "change_pct": 0.5,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 49.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 58.75,
+      "change_pct": 1.63,
+      "flags": [
+        "Closed above its 200-day average"
+      ],
+      "volume_x": 0.2,
+      "range_pos_pct": 67.0,
+      "vs_200d": "above",
+      "rsi": 59.0,
+      "news": [
+        "TECK vs. BHP: Which Stock Should Value Investors Buy Now?"
+      ]
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 148.34,
+      "change_pct": 0.35,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 24.0,
+      "vs_200d": "below",
+      "rsi": 52.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 14.23,
+      "change_pct": 5.21,
+      "flags": [
+        "Up 5.2% on the day"
+      ],
+      "volume_x": 0.5,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 54.0,
+      "news": []
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 35.86,
+      "change_pct": 1.01,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 75.58,
+      "change_pct": 0.61,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 25.0,
+      "vs_200d": "below",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 36.71,
+      "change_pct": 0.6,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 59.0,
+      "vs_200d": "below",
+      "rsi": 32.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 24.17,
+      "change_pct": 0.62,
+      "flags": [
+        "RSI 73 (overbought zone)"
+      ],
+      "volume_x": 0.1,
+      "range_pos_pct": 92.0,
+      "vs_200d": "above",
+      "rsi": 73.0,
+      "news": [
+        "Coles sees sales boost from rival Woolworths\u2019 cyber disruption"
+      ]
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 29.32,
+      "change_pct": 0.96,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 58.0,
+      "vs_200d": "above",
+      "rsi": 61.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 38.04,
+      "change_pct": 1.04,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 62.0,
+      "vs_200d": "above",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.77,
+      "change_pct": 0.75,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 47079.28,
+      "change_pct": -1.88,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 9.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1528.6,
+      "change_pct": -1.06,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 14.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 59.09,
+      "change_pct": -2.18,
+      "flags": [],
+      "volume_x": 0.8,
+      "range_pos_pct": 7.0,
+      "vs_200d": "below",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.77,
+      "change_pct": -0.71,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3622.9,
+      "change_pct": 0.43,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.94,
+      "change_pct": 2.35,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    }
+  ],
+  "failed": [],
+  "summary": "Here are today\u2019s notable market movements based on the latest data:\n\n* **Fortescue (FMG)** recorded the largest price jump, rising 5.21% to close at 14.23. \n* **Key Moving Averages Reached:** The **ASX 20** (+1.64% to 5,130.9), **BHP** (+1.63% to 58.75), and **S&P 500 futures** (+0.82% to 7,444.0) all closed above their respective 200-day moving averages. BHP was also featured in a headline comparing it to TECK for value investors.\n* **Coles (COL)** rose 0.62% to 24.17 amid news of a sales boost stemming from rival Woolworths\u2019 cyber disruption. From a technical standpoint, Coles entered the overbought territory with an RSI of 73. \n\nThese shifts are notable as multiple instruments crossed technical 200-day thresholds, while Coles showed potential technical overextension alongside corporate headlines."
+}
