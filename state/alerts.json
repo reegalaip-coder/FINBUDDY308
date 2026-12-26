@@ -7,10 +7,6 @@
     "bar_date": "2026-12-25",
     "level": 2
   },
-  "CBA.AX": {
-    "bar_date": "2026-12-18",
-    "level": 1
-  },
   "COL.AX": {
     "bar_date": "2026-12-23",
     "level": 1
@@ -58,10 +54,6 @@
   "XRP-USD": {
     "bar_date": "2026-12-25",
     "level": 2
-  },
-  "YM=F": {
-    "bar_date": "2026-12-18",
-    "level": 1
   },
   "^CNXIT": {
     "bar_date": "2026-12-24",
