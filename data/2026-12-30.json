@@ -1,0 +1,358 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 27755.77,
+      "change_pct": -0.6,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 58.0,
+      "vs_200d": "below",
+      "rsi": 54.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 28106.25,
+      "change_pct": -0.28,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 60.0,
+      "vs_200d": "below",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 50845.0,
+      "change_pct": 0.01,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 60.0,
+      "vs_200d": "below",
+      "rsi": 55.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7464.0,
+      "change_pct": -0.22,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2707.3,
+      "change_pct": -0.17,
+      "flags": [],
+      "volume_x": 0.0,
+      "range_pos_pct": 43.0,
+      "vs_200d": "below",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 9047.3,
+      "change_pct": 0.23,
+      "flags": [],
+      "range_pos_pct": 75.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5151.6,
+      "change_pct": 0.36,
+      "flags": [],
+      "range_pos_pct": 63.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.86,
+      "change_pct": -0.17,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 54.0
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25390.65,
+      "change_pct": 0.44,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 63391.75,
+      "change_pct": 0.66,
+      "flags": [
+        "Volume 3.4x the 20-day average"
+      ],
+      "volume_x": 3.4,
+      "range_pos_pct": 90.0,
+      "vs_200d": "above",
+      "rsi": 55.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 71752.3,
+      "change_pct": 0.19,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22373.65,
+      "change_pct": 0.35,
+      "flags": [],
+      "range_pos_pct": 72.0,
+      "vs_200d": "above",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17822.85,
+      "change_pct": -0.29,
+      "flags": [],
+      "range_pos_pct": 84.0,
+      "vs_200d": "above",
+      "rsi": 47.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 82519.08,
+      "change_pct": 0.41,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 31871.55,
+      "change_pct": 0.92,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 46.0,
+      "vs_200d": "above",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 151.57,
+      "change_pct": -0.26,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 88.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 62.24,
+      "change_pct": -0.27,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 61.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 162.59,
+      "change_pct": -0.26,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 52.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 58.3,
+      "change_pct": -0.21,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 63.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 147.6,
+      "change_pct": -0.16,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 22.0,
+      "vs_200d": "below",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.76,
+      "change_pct": -1.15,
+      "flags": [],
+      "volume_x": 0.3,
+      "range_pos_pct": 6.0,
+      "vs_200d": "below",
+      "rsi": 46.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 36.02,
+      "change_pct": -0.22,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 13.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 76.4,
+      "change_pct": 0.07,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 29.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 37.33,
+      "change_pct": 0.65,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 63.0,
+      "vs_200d": "below",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 24.75,
+      "change_pct": 0.98,
+      "flags": [
+        "New 52-week high",
+        "RSI 78 (overbought zone)"
+      ],
+      "volume_x": 0.1,
+      "range_pos_pct": 100.0,
+      "vs_200d": "above",
+      "rsi": 78.0,
+      "news": [
+        "Coles (ASX:COL) Shares Look Reasonably Priced On Future Cash Flow"
+      ]
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 29.25,
+      "change_pct": -1.03,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 59.0,
+      "vs_200d": "above",
+      "rsi": 60.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 37.99,
+      "change_pct": -0.41,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 61.0,
+      "vs_200d": "above",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.91,
+      "change_pct": -0.92,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 48143.07,
+      "change_pct": -1.68,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 12.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1539.26,
+      "change_pct": -2.14,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 15.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 59.37,
+      "change_pct": -1.07,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 8.0,
+      "vs_200d": "below",
+      "rsi": 44.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.75,
+      "change_pct": -2.94,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3563.5,
+      "change_pct": -1.1,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 41.48,
+      "change_pct": -0.18,
+      "flags": [
+        "Volume 7.7x the 20-day average"
+      ],
+      "volume_x": 7.7,
+      "range_pos_pct": 2.0,
+      "vs_200d": "below",
+      "rsi": 41.0,
+      "news": [
+        "Pan American Silver (PAAS) Declines More Than Market: Some Information for Investors",
+        "Blossom Gold Inc. Reviews 2026 Progress and Outlines 2027 Priorities for Rosebud Project (TSX:BGAU)",
+        "BC-Gold-Silver"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": "Here is today\u2019s market update based on the latest data:\n\n* **Coles (COL):** Rose 0.98% to 24.75, reaching a new 52-week high. Notably, its Relative Strength Index (RSI) has reached 78, entering the overbought zone, amid commentary indicating the shares look reasonably priced based on future cash flow.\n* **Nifty Bank:** Advanced 0.66% to 63,391.75, marked by a surge in trading activity with volume reaching 3.4 times its 20-day average.\n* **Silver (US$/oz):** Slipped 0.18% to 41.48, seeing unusually heavy market interest with volume hitting 7.7 times its 20-day average. Related news highlights include Pan American Silver declining more than the market and project updates from Blossom Gold Inc."
+}
