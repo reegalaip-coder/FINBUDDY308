@@ -21,11 +21,11 @@
   },
   "SOL-USD": {
     "bar_date": "2026-12-31",
-    "level": 1
+    "level": -1
   },
   "XRP-USD": {
     "bar_date": "2026-12-31",
-    "level": 1
+    "level": -1
   },
   "^CNXIT": {
     "bar_date": "2026-12-24",
