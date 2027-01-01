@@ -24,11 +24,7 @@
     "level": -1
   },
   "XRP-USD": {
-    "bar_date": "2026-12-31",
-    "level": -1
-  },
-  "^CNXIT": {
-    "bar_date": "2026-12-24",
+    "bar_date": "2027-01-01",
     "level": -1
   }
 }
