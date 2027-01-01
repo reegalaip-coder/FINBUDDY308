@@ -1,0 +1,359 @@
+{
+  "results": [
+    {
+      "ticker": "^NDX",
+      "price": 27264.36,
+      "change_pct": -1.06,
+      "flags": [],
+      "volume_x": 0.1,
+      "range_pos_pct": 52.0,
+      "vs_200d": "below",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "NQ=F",
+      "price": 27471.0,
+      "change_pct": -1.25,
+      "flags": [],
+      "range_pos_pct": 52.0,
+      "vs_200d": "below",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "YM=F",
+      "price": 49730.0,
+      "change_pct": -1.16,
+      "flags": [],
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "ES=F",
+      "price": 7306.0,
+      "change_pct": -1.16,
+      "flags": [],
+      "range_pos_pct": 62.0,
+      "vs_200d": "below",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "RTY=F",
+      "price": 2629.3,
+      "change_pct": -1.28,
+      "flags": [],
+      "range_pos_pct": 31.0,
+      "vs_200d": "below",
+      "rsi": 40.0
+    },
+    {
+      "ticker": "^AXJO",
+      "price": 8994.5,
+      "change_pct": -0.9,
+      "flags": [],
+      "range_pos_pct": 69.0,
+      "vs_200d": "above",
+      "rsi": 54.0
+    },
+    {
+      "ticker": "^ATLI",
+      "price": 5126.5,
+      "change_pct": -0.84,
+      "flags": [],
+      "range_pos_pct": 59.0,
+      "vs_200d": "above",
+      "rsi": 50.0
+    },
+    {
+      "ticker": "ILC.AX",
+      "price": 34.59,
+      "change_pct": -1.09,
+      "flags": [
+        "Volume 2.8x the 20-day average"
+      ],
+      "volume_x": 2.8,
+      "range_pos_pct": 74.0,
+      "vs_200d": "above",
+      "rsi": 49.0,
+      "news": []
+    },
+    {
+      "ticker": "^NSEI",
+      "price": 25078.65,
+      "change_pct": -0.78,
+      "flags": [],
+      "volume_x": 1.3,
+      "range_pos_pct": 69.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "^NSEBANK",
+      "price": 62653.45,
+      "change_pct": -0.31,
+      "flags": [],
+      "volume_x": 1.7,
+      "range_pos_pct": 85.0,
+      "vs_200d": "above",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "^NSMIDCP",
+      "price": 70904.35,
+      "change_pct": -0.95,
+      "flags": [
+        "Volume 2.1x the 20-day average"
+      ],
+      "volume_x": 2.1,
+      "range_pos_pct": 73.0,
+      "vs_200d": "above",
+      "rsi": 36.0,
+      "news": []
+    },
+    {
+      "ticker": "NIFTYMIDCAP150.NS",
+      "price": 22136.15,
+      "change_pct": -0.89,
+      "flags": [
+        "Closed below its 200-day average"
+      ],
+      "range_pos_pct": 66.0,
+      "vs_200d": "below",
+      "rsi": 38.0,
+      "news": []
+    },
+    {
+      "ticker": "NIFTYSMLCAP250.NS",
+      "price": 17521.5,
+      "change_pct": -1.53,
+      "flags": [],
+      "range_pos_pct": 77.0,
+      "vs_200d": "above",
+      "rsi": 38.0
+    },
+    {
+      "ticker": "^BSESN",
+      "price": 81546.42,
+      "change_pct": -0.77,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 70.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "^CNXIT",
+      "price": 31749.55,
+      "change_pct": -0.01,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 45.0,
+      "vs_200d": "above",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "A200.AX",
+      "price": 150.48,
+      "change_pct": -0.98,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 81.0,
+      "vs_200d": "above",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "NDQ.AX",
+      "price": 61.8,
+      "change_pct": -0.85,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 79.0,
+      "vs_200d": "above",
+      "rsi": 58.0
+    },
+    {
+      "ticker": "CBA.AX",
+      "price": 160.59,
+      "change_pct": -1.55,
+      "flags": [],
+      "volume_x": 0.7,
+      "range_pos_pct": 47.0,
+      "vs_200d": "below",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "BHP.AX",
+      "price": 58.93,
+      "change_pct": 1.03,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 66.0,
+      "vs_200d": "above",
+      "rsi": 60.0
+    },
+    {
+      "ticker": "RIO.AX",
+      "price": 148.61,
+      "change_pct": 0.69,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 24.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "FMG.AX",
+      "price": 13.64,
+      "change_pct": -0.8,
+      "flags": [],
+      "volume_x": 0.9,
+      "range_pos_pct": 5.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "NAB.AX",
+      "price": 35.61,
+      "change_pct": -1.52,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 10.0,
+      "vs_200d": "below",
+      "rsi": 42.0
+    },
+    {
+      "ticker": "WES.AX",
+      "price": 75.6,
+      "change_pct": -1.18,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 25.0,
+      "vs_200d": "below",
+      "rsi": 49.0
+    },
+    {
+      "ticker": "WOW.AX",
+      "price": 36.89,
+      "change_pct": -1.23,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 60.0,
+      "vs_200d": "below",
+      "rsi": 36.0
+    },
+    {
+      "ticker": "COL.AX",
+      "price": 24.45,
+      "change_pct": -1.81,
+      "flags": [],
+      "volume_x": 0.4,
+      "range_pos_pct": 91.0,
+      "vs_200d": "above",
+      "rsi": 69.0
+    },
+    {
+      "ticker": "GMG.AX",
+      "price": 28.94,
+      "change_pct": -1.63,
+      "flags": [],
+      "volume_x": 0.6,
+      "range_pos_pct": 55.0,
+      "vs_200d": "above",
+      "rsi": 56.0
+    },
+    {
+      "ticker": "ANZ.AX",
+      "price": 37.75,
+      "change_pct": -1.54,
+      "flags": [],
+      "volume_x": 0.5,
+      "range_pos_pct": 58.0,
+      "vs_200d": "above",
+      "rsi": 43.0
+    },
+    {
+      "ticker": "GYG.AX",
+      "price": 26.93,
+      "change_pct": -0.41,
+      "flags": [],
+      "volume_x": 0.2,
+      "range_pos_pct": 82.0,
+      "vs_200d": "above",
+      "rsi": 57.0
+    },
+    {
+      "ticker": "BTC-USD",
+      "price": 49138.1,
+      "change_pct": -1.6,
+      "flags": [],
+      "volume_x": 1.1,
+      "range_pos_pct": 14.0,
+      "vs_200d": "below",
+      "rsi": 48.0
+    },
+    {
+      "ticker": "ETH-USD",
+      "price": 1586.2,
+      "change_pct": -0.52,
+      "flags": [],
+      "volume_x": 1.0,
+      "range_pos_pct": 18.0,
+      "vs_200d": "below",
+      "rsi": 53.0
+    },
+    {
+      "ticker": "SOL-USD",
+      "price": 59.51,
+      "change_pct": -1.42,
+      "flags": [],
+      "volume_x": 1.2,
+      "range_pos_pct": 8.0,
+      "vs_200d": "below",
+      "rsi": 45.0
+    },
+    {
+      "ticker": "XRP-USD",
+      "price": 0.74,
+      "change_pct": -2.41,
+      "flags": [
+        "Within 1% of its 52-week low"
+      ],
+      "volume_x": 1.0,
+      "range_pos_pct": 1.0,
+      "vs_200d": "below",
+      "rsi": 37.0,
+      "news": [
+        "Gemini Predicts How Much of XRP\u2019s Lost Value It Could Recover by 2028",
+        "Could New US Stablecoin Rules Change XRP\u2019s Role in Ripple Payments?",
+        "Could Ripple\u2019s Banking License Give XRP Access to the Federal Reserve?"
+      ]
+    },
+    {
+      "ticker": "GC=F",
+      "price": 3588.9,
+      "change_pct": 1.56,
+      "flags": [],
+      "range_pos_pct": 4.0,
+      "vs_200d": "below",
+      "rsi": 41.0
+    },
+    {
+      "ticker": "SI=F",
+      "price": 42.54,
+      "change_pct": 5.63,
+      "flags": [
+        "Up 5.6% on the day"
+      ],
+      "range_pos_pct": 3.0,
+      "vs_200d": "below",
+      "rsi": 46.0,
+      "news": [
+        "Why Hycroft Mining Stock Eked out a Gain on Thursday",
+        "Silver prices today, Thursday, December 31, 2026: Silver prices down 45.5% YOY this New Year's Eve",
+        "2 Silver ETFs to Watch for Outsized Volume in Trading"
+      ]
+    }
+  ],
+  "failed": [],
+  "summary": null
+}
