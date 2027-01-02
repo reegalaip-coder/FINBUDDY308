@@ -1,10 +1,10 @@
 {
   "BTC-USD": {
-    "bar_date": "2027-01-01",
-    "level": -1
+    "bar_date": "2027-01-02",
+    "level": -2
   },
   "ETH-USD": {
-    "bar_date": "2027-01-01",
+    "bar_date": "2027-01-02",
     "level": -1
   },
   "FMG.AX": {
@@ -20,11 +20,11 @@
     "level": 1
   },
   "SOL-USD": {
-    "bar_date": "2026-12-31",
+    "bar_date": "2027-01-02",
     "level": -1
   },
   "XRP-USD": {
-    "bar_date": "2027-01-01",
+    "bar_date": "2027-01-02",
     "level": -1
   }
 }
